@@ -11,6 +11,10 @@
   <title>Ground Breaker - SentiLab (센치랩)</title>
   <meta name="description" content="Ground Breaker는 한손 컨트롤이 가능한 모바일 아케이드 게임입니다. 더 깊이 내려가고, 전 세계 유저와 랭킹을 경쟁하세요." />
   <link rel="canonical" href="https://sentilab.dev/ground-breaker-game.html" />
+  <link rel="alternate" hreflang="ko" href="https://sentilab.dev/ground-breaker-game.html" />
+  <link rel="alternate" hreflang="en" href="https://sentilab.dev/ground-breaker-game.html?lang=en" />
+  <link rel="alternate" hreflang="ja" href="https://sentilab.dev/ground-breaker-game.html?lang=ja" />
+  <link rel="alternate" hreflang="x-default" href="https://sentilab.dev/ground-breaker-game.html" />
   <meta name="theme-color" content="#0b0d17" />
   <style>
     :root {
@@ -152,6 +156,7 @@
       .phone.l { transform: translateX(-45%) rotate(-9deg) translateY(30px); }
       .phone.r { transform: translateX(45%) rotate(9deg) translateY(30px); }
     }
+    @media (max-width: 560px) { .nav-r { gap: 4px; } .nav-r .back[data-policy] { display: none; } .back { padding: 8px 10px; } }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: none; } }
   </style>
 </head>
@@ -164,9 +169,10 @@
       <nav>
         <a href="./index.html" class="logo"><span class="logo-mark">S</span>SentiLab</a>
         <div class="nav-r">
-          <a class="back" href="./index.html#games">← 전체 게임</a>
-          <a class="back" href="./ground-breaker.html">개인정보처리방침</a>
-          <button class="icon-btn" id="themeBtn" aria-label="테마 전환">🌙</button>
+          <a class="back" href="./index.html#games" data-i18n="nav.all">← 전체 게임</a>
+          <a class="back" href="./ground-breaker.html" data-policy data-i18n="nav.privacy">개인정보처리방침</a>
+          <div class="lang-switch"></div>
+          <button class="icon-btn" id="themeBtn" aria-label="테마 전환" data-i18n-attr="aria-label:a11y.theme">🌙</button>
         </div>
       </nav>
     </div>
@@ -177,22 +183,22 @@
     <div class="hero">
       <div class="wrap hero-grid">
         <div>
-          <span class="badge reveal"><i></i> Google Play 출시 · 무료 플레이</span>
-          <h1 class="reveal" style="--d:.1s"><span class="grad-text">Ground</span><br />Breaker</h1>
-          <p class="lead reveal" style="--d:.2s">집중력과 전략 컨트롤이 핵심인 <b>한손 컨트롤</b> 모바일 아케이드 게임. 더 깊이 내려가고, 전 세계 유저와 랭킹을 경쟁하세요.</p>
+          <span class="badge reveal"><i></i> <span data-i18n="hero.badge">Google Play 출시 · 무료 플레이</span></span>
+          <h1 class="reveal" style="--d:.1s" data-i18n="hero.title"><span class="grad-text">Ground</span><br />Breaker</h1>
+          <p class="lead reveal" style="--d:.2s" data-i18n="hero.lead">집중력과 전략 컨트롤이 핵심인 <b>한손 컨트롤</b> 모바일 아케이드 게임. 더 깊이 내려가고, 전 세계 유저와 랭킹을 경쟁하세요.</p>
           <div class="cta reveal" style="--d:.3s">
-            <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.sentilab.groundbreaker" target="_blank" rel="noopener">▶ Google Play에서 다운로드</a>
-            <a class="btn ghost" href="#about">게임 소개 보기</a>
+            <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.sentilab.groundbreaker" target="_blank" rel="noopener" data-i18n="hero.dl">▶ Google Play에서 다운로드</a>
+            <a class="btn ghost" href="#about" data-i18n="hero.more">게임 소개 보기</a>
           </div>
-          <div class="pills reveal" style="--d:.4s"><span>한손 컨트롤</span><span>아케이드</span><span>글로벌 랭킹</span><span>무료</span></div>
+          <div class="pills reveal" style="--d:.4s" data-i18n="hero.pills"><span>한손 컨트롤</span><span>아케이드</span><span>글로벌 랭킹</span><span>무료</span></div>
         </div>
 
         <div class="visual reveal" style="--d:.2s" id="tilt">
           <div class="phone side l"><div class="screen" data-ph="0"></div></div>
           <div class="phone side r"><div class="screen" data-ph="1"></div></div>
-          <div class="phone main"><div class="screen video"><iframe src="https://www.youtube.com/embed/66s0VxUhlSU?controls=0&amp;playsinline=1&amp;rel=0" title="Ground Breaker 플레이 영상" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div></div>
-          <div class="fc a">🏆 글로벌 랭킹</div>
-          <div class="fc b">⛏️ 더 깊이!</div>
+          <div class="phone main"><div class="screen video"><iframe src="https://www.youtube.com/embed/66s0VxUhlSU?controls=0&amp;playsinline=1&amp;rel=0" data-i18n-attr="title:video.title" title="Ground Breaker 플레이 영상" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div></div>
+          <div class="fc a" data-i18n="fc.a">🏆 글로벌 랭킹</div>
+          <div class="fc b" data-i18n="fc.b">⛏️ 더 깊이!</div>
         </div>
       </div>
     </div>
@@ -201,10 +207,10 @@
     <section id="about">
       <div class="wrap">
         <div class="reveal"><div class="eyebrow">About the Game</div>
-        <h2 class="title">Ground Breaker는 어떤 게임인가요?</h2></div>
-        <p class="intro reveal">조작은 단순합니다. 하지만 점점 빨라지는 템포와 긴장감 때문에 어느 순간 <b>손에 땀이 나기 시작</b>합니다.
+        <h2 class="title" data-i18n="about.title">Ground Breaker는 어떤 게임인가요?</h2></div>
+        <p class="intro reveal" data-i18n="about.p1">조작은 단순합니다. 하지만 점점 빨라지는 템포와 긴장감 때문에 어느 순간 <b>손에 땀이 나기 시작</b>합니다.
           목표는 하나, <b>더 깊이 내려가기.</b> 귀여운 캐릭터를 해금하고, 전 세계 유저와 랭킹을 경쟁하세요.</p>
-        <p class="intro reveal" style="margin-top:14px">“<b>한 판만 더…</b>” 이 말을 계속하게 되는 구조로 설계했습니다.</p>
+        <p class="intro reveal" style="margin-top:14px" data-i18n="about.p2">“<b>한 판만 더…</b>” 이 말을 계속하게 되는 구조로 설계했습니다.</p>
       </div>
     </section>
 
@@ -212,12 +218,12 @@
     <section id="why">
       <div class="wrap">
         <div class="reveal"><div class="eyebrow">Why</div>
-        <h2 class="title">왜 이 게임을 만들었을까?</h2></div>
+        <h2 class="title" data-i18n="why.title">왜 이 게임을 만들었을까?</h2></div>
         <div class="quote reveal">
-          <p style="margin-bottom:18px">요즘 모바일 게임을 하다 보면 광고가 너무 많거나, 자동 플레이가 대부분이거나, 결국 과금 중심 구조인 경우가 많다고 느꼈습니다. 그래서 저는 생각했습니다.</p>
-          <q>“실력으로만 승부하는 게임을 만들어보자.”</q>
-          <p>Ground Breaker는 이렇게 만들어졌습니다.</p>
-          <div class="principles"><span>운보다 실력</span><span>과금보다 컨트롤</span><span>복잡함보다 순수한 재미</span></div>
+          <p style="margin-bottom:18px" data-i18n="why.p1">요즘 모바일 게임을 하다 보면 광고가 너무 많거나, 자동 플레이가 대부분이거나, 결국 과금 중심 구조인 경우가 많다고 느꼈습니다. 그래서 저는 생각했습니다.</p>
+          <q data-i18n="why.quote">“실력으로만 승부하는 게임을 만들어보자.”</q>
+          <p data-i18n="why.p2">Ground Breaker는 이렇게 만들어졌습니다.</p>
+          <div class="principles" data-i18n="why.principles"><span>운보다 실력</span><span>과금보다 컨트롤</span><span>복잡함보다 순수한 재미</span></div>
         </div>
       </div>
     </section>
@@ -226,14 +232,14 @@
     <section id="features">
       <div class="wrap">
         <div class="reveal"><div class="eyebrow">Features</div>
-        <h2 class="title">게임 특징</h2></div>
+        <h2 class="title" data-i18n="feat.title">게임 특징</h2></div>
         <div class="grid3">
-          <div class="tile reveal"><div class="ico">👆</div><h3>간단한 조작 방식</h3><p>한 손으로 바로 시작할 수 있어요.</p></div>
-          <div class="tile reveal" style="--d:.06s"><div class="ico">📈</div><h3>점점 어려워지는 난이도</h3><p>빨라지는 템포와 쌓이는 긴장감.</p></div>
-          <div class="tile reveal" style="--d:.12s"><div class="ico">🏅</div><h3>최고 점수 갱신</h3><p>기록을 넘어서는 성취감.</p></div>
-          <div class="tile reveal" style="--d:.18s"><div class="ico">⚡</div><h3>가볍고 빠른 실행</h3><p>짧은 시간에도 몰입할 수 있어요.</p></div>
-          <div class="tile reveal" style="--d:.24s"><div class="ico">🐹</div><h3>귀여운 캐릭터 해금</h3><p>더 깊이 내려가며 모아보세요.</p></div>
-          <div class="tile reveal" style="--d:.3s"><div class="ico">🆓</div><h3>무료 플레이 가능</h3><p>부담 없이 지금 바로 즐기세요.</p></div>
+          <div class="tile reveal"><div class="ico">👆</div><h3 data-i18n="feat.1.t">간단한 조작 방식</h3><p data-i18n="feat.1.d">한 손으로 바로 시작할 수 있어요.</p></div>
+          <div class="tile reveal" style="--d:.06s"><div class="ico">📈</div><h3 data-i18n="feat.2.t">점점 어려워지는 난이도</h3><p data-i18n="feat.2.d">빨라지는 템포와 쌓이는 긴장감.</p></div>
+          <div class="tile reveal" style="--d:.12s"><div class="ico">🏅</div><h3 data-i18n="feat.3.t">최고 점수 갱신</h3><p data-i18n="feat.3.d">기록을 넘어서는 성취감.</p></div>
+          <div class="tile reveal" style="--d:.18s"><div class="ico">⚡</div><h3 data-i18n="feat.4.t">가볍고 빠른 실행</h3><p data-i18n="feat.4.d">짧은 시간에도 몰입할 수 있어요.</p></div>
+          <div class="tile reveal" style="--d:.24s"><div class="ico">🐹</div><h3 data-i18n="feat.5.t">귀여운 캐릭터 해금</h3><p data-i18n="feat.5.d">더 깊이 내려가며 모아보세요.</p></div>
+          <div class="tile reveal" style="--d:.3s"><div class="ico">🆓</div><h3 data-i18n="feat.6.t">무료 플레이 가능</h3><p data-i18n="feat.6.d">부담 없이 지금 바로 즐기세요.</p></div>
         </div>
       </div>
     </section>
@@ -243,22 +249,22 @@
       <div class="wrap two">
         <div>
           <div class="reveal"><div class="eyebrow">Recommended</div>
-          <h2 class="title">이런 분들에게 추천해요</h2></div>
+          <h2 class="title" data-i18n="rec.title">이런 분들에게 추천해요</h2></div>
           <ul class="list">
-            <li class="reveal">킬링타임용 모바일 게임 찾는 분</li>
-            <li class="reveal" style="--d:.06s">짧지만 몰입감 있는 아케이드 게임 좋아하는 분</li>
-            <li class="reveal" style="--d:.12s">집중력 테스트 해보고 싶은 분</li>
-            <li class="reveal" style="--d:.18s">인디 게임을 응원하고 싶은 분</li>
+            <li class="reveal" data-i18n="rec.1">킬링타임용 모바일 게임 찾는 분</li>
+            <li class="reveal" style="--d:.06s" data-i18n="rec.2">짧지만 몰입감 있는 아케이드 게임 좋아하는 분</li>
+            <li class="reveal" style="--d:.12s" data-i18n="rec.3">집중력 테스트 해보고 싶은 분</li>
+            <li class="reveal" style="--d:.18s" data-i18n="rec.4">인디 게임을 응원하고 싶은 분</li>
           </ul>
         </div>
         <div>
           <div class="reveal"><div class="eyebrow">Roadmap</div>
-          <h2 class="title">앞으로의 업데이트</h2></div>
+          <h2 class="title" data-i18n="road.title">앞으로의 업데이트</h2></div>
           <div class="roadmap">
-            <div class="road reveal"><em>🆕</em><div><b>새로운 모드와 캐릭터 추가</b><span>더 다양한 플레이를 준비 중이에요.</span></div></div>
-            <div class="road reveal" style="--d:.08s"><em>✨</em><div><b>UI / 이펙트 개선</b><span>더 보기 좋고 손맛 있게.</span></div></div>
+            <div class="road reveal"><em>🆕</em><div><b data-i18n="road.1.t">새로운 모드와 캐릭터 추가</b><span data-i18n="road.1.d">더 다양한 플레이를 준비 중이에요.</span></div></div>
+            <div class="road reveal" style="--d:.08s"><em>✨</em><div><b data-i18n="road.2.t">UI / 이펙트 개선</b><span data-i18n="road.2.d">더 보기 좋고 손맛 있게.</span></div></div>
           </div>
-          <p class="note reveal">출시가 끝이 아니라 시작이라고 생각합니다. 유저 피드백을 적극 반영해 계속 발전시켜 나가겠습니다.</p>
+          <p class="note reveal" data-i18n="road.note">출시가 끝이 아니라 시작이라고 생각합니다. 유저 피드백을 적극 반영해 계속 발전시켜 나가겠습니다.</p>
         </div>
       </div>
     </section>
@@ -268,11 +274,11 @@
       <div class="wrap">
         <div class="cta-box reveal">
           <div class="stars" aria-hidden="true">⭐⭐⭐⭐⭐</div>
-          <h2>🙏 작은 부탁</h2>
-          <p>출시 초기라 다운로드와 리뷰 하나하나가 정말 큰 힘이 됩니다.<br />재미있게 플레이하셨다면 별점 ⭐ 과 짧은 리뷰 한 줄 부탁드립니다.</p>
+          <h2 data-i18n="cta.title">🙏 작은 부탁</h2>
+          <p data-i18n="cta.p">출시 초기라 다운로드와 리뷰 하나하나가 정말 큰 힘이 됩니다.<br />재미있게 플레이하셨다면 별점 ⭐ 과 짧은 리뷰 한 줄 부탁드립니다.</p>
           <div class="cta">
-            <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.sentilab.groundbreaker" target="_blank" rel="noopener">▶ Ground Breaker 다운로드</a>
-            <a class="btn ghost" href="./ground-breaker.html">🔒 개인정보처리방침</a>
+            <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.sentilab.groundbreaker" target="_blank" rel="noopener" data-i18n="cta.dl">▶ Ground Breaker 다운로드</a>
+            <a class="btn ghost" href="./ground-breaker.html" data-policy data-i18n="cta.privacy">🔒 개인정보처리방침</a>
           </div>
         </div>
       </div>
@@ -282,10 +288,99 @@
   <footer>
     <div class="wrap foot">
       <div>© 2026 SentiLab. All Rights Reserved.</div>
-      <nav><a href="./index.html">홈</a><a href="./ground-breaker.html">개인정보처리방침</a><a href="#top" onclick="scrollTo({top:0});return false">맨 위로 ↑</a></nav>
+      <nav><a href="./index.html" data-i18n="foot.home">홈</a><a href="./ground-breaker.html" data-policy data-i18n="nav.privacy">개인정보처리방침</a><a href="#top" onclick="scrollTo({top:0});return false" data-i18n="foot.top">맨 위로 ↑</a></nav>
     </div>
   </footer>
 
+<script>
+/* ===== 번역 (한국어 기본 텍스트는 HTML 에 있습니다) ===== */
+window.I18N = {
+  ko: { "shot.alt": "Ground Breaker 스크린샷", "shot.ph": "임시 스크린샷", "yt.label": "YouTube에서 플레이 영상 보기", "yt.thumb": "Ground Breaker 플레이 영상 썸네일" },
+  en: {
+    "meta.title": "Ground Breaker - SentiLab",
+    "meta.desc": "Ground Breaker is a one-handed mobile arcade game. Dig deeper and compete with players around the world on the leaderboard.",
+    "a11y.theme": "Toggle theme",
+    "nav.all": "← All Games", "nav.privacy": "Privacy Policy",
+    "hero.badge": "Out now on Google Play · Free to play",
+    "hero.lead": "A <b>one-handed</b> mobile arcade game where focus and strategic control are everything. Dig deeper and compete with players around the world.",
+    "hero.dl": "▶ Get it on Google Play", "hero.more": "About the Game",
+    "hero.pills": "<span>One-Handed</span><span>Arcade</span><span>Global Ranking</span><span>Free</span>",
+    "video.title": "Ground Breaker gameplay video",
+    "fc.a": "🏆 Global Ranking", "fc.b": "⛏️ Dig deeper!",
+    "about.title": "What is Ground Breaker?",
+    "about.p1": "The controls are simple. But as the tempo speeds up and the tension builds, at some point <b>your palms start to sweat</b>. There is only one goal: <b>dig deeper.</b> Unlock cute characters and compete with players around the world on the leaderboard.",
+    "about.p2": "It's designed so you'll keep saying, “<b>Just one more round…</b>”",
+    "why.title": "Why did I make this game?",
+    "why.p1": "Playing mobile games these days, I often felt there were too many ads, too much auto-play, or that everything ended up revolving around in-app purchases. So I thought:",
+    "why.quote": "“Let's make a game where only skill decides the winner.”",
+    "why.p2": "That's how Ground Breaker was born.",
+    "why.principles": "<span>Skill over luck</span><span>Control over spending</span><span>Pure fun over complexity</span>",
+    "feat.title": "Features",
+    "feat.1.t": "Simple Controls", "feat.1.d": "Jump right in with just one hand.",
+    "feat.2.t": "Rising Difficulty", "feat.2.d": "A faster tempo and mounting tension.",
+    "feat.3.t": "Beat Your High Score", "feat.3.d": "The thrill of breaking your own record.",
+    "feat.4.t": "Light & Fast", "feat.4.d": "Get absorbed even in a short session.",
+    "feat.5.t": "Unlock Cute Characters", "feat.5.d": "Collect them as you dig deeper.",
+    "feat.6.t": "Free to Play", "feat.6.d": "Jump in now, no strings attached.",
+    "rec.title": "Recommended for",
+    "rec.1": "Anyone looking for a mobile game to kill time",
+    "rec.2": "Fans of short but immersive arcade games",
+    "rec.3": "Anyone who wants to test their focus",
+    "rec.4": "Anyone who wants to support indie games",
+    "road.title": "Upcoming Updates",
+    "road.1.t": "New modes and characters", "road.1.d": "More ways to play are on the way.",
+    "road.2.t": "UI / effects improvements", "road.2.d": "Better looking and more satisfying.",
+    "road.note": "We see launch not as the end but as the beginning. We'll keep improving the game by actively listening to player feedback.",
+    "cta.title": "🙏 A small request",
+    "cta.p": "We've only just launched, so every download and review means a lot.<br />If you enjoyed the game, please leave a star rating ⭐ and a short review.",
+    "cta.dl": "▶ Download Ground Breaker", "cta.privacy": "🔒 Privacy Policy",
+    "foot.home": "Home", "foot.top": "Back to top ↑",
+    "shot.alt": "Ground Breaker screenshot", "shot.ph": "Placeholder screenshot", "yt.label": "Watch the gameplay video on YouTube", "yt.thumb": "Ground Breaker gameplay video thumbnail"
+  },
+  ja: {
+    "meta.title": "Ground Breaker - SentiLab（センチラボ）",
+    "meta.desc": "Ground Breakerは片手で操作できるモバイルアーケードゲームです。より深く掘り進み、世界中のプレイヤーとランキングを競いましょう。",
+    "a11y.theme": "テーマ切り替え",
+    "nav.all": "← ゲーム一覧", "nav.privacy": "プライバシーポリシー",
+    "hero.badge": "Google Playで配信中・基本無料",
+    "hero.lead": "集中力と戦略的なコントロールがカギの<b>片手操作</b>モバイルアーケードゲーム。より深く掘り進み、世界中のプレイヤーとランキングを競いましょう。",
+    "hero.dl": "▶ Google Playでダウンロード", "hero.more": "ゲーム紹介を見る",
+    "hero.pills": "<span>片手操作</span><span>アーケード</span><span>グローバルランキング</span><span>無料</span>",
+    "video.title": "Ground Breaker プレイ動画",
+    "fc.a": "🏆 グローバルランキング", "fc.b": "⛏️ もっと深く！",
+    "about.title": "Ground Breakerってどんなゲーム？",
+    "about.p1": "操作はシンプル。でも、どんどん速くなるテンポと緊張感で、気づけば<b>手に汗をにぎっています</b>。目標はただひとつ、<b>もっと深く掘り進むこと。</b>かわいいキャラクターを解放し、世界中のプレイヤーとランキングを競いましょう。",
+    "about.p2": "「<b>あと1回だけ…</b>」と言い続けてしまうように設計しました。",
+    "why.title": "なぜこのゲームを作ったのか？",
+    "why.p1": "最近のモバイルゲームは、広告が多すぎたり、オートプレイばかりだったり、結局は課金中心の仕組みになっていることが多いと感じていました。そこで考えました。",
+    "why.quote": "「実力だけで勝負するゲームを作ろう。」",
+    "why.p2": "Ground Breakerはこうして生まれました。",
+    "why.principles": "<span>運より実力</span><span>課金よりコントロール</span><span>複雑さより純粋な楽しさ</span>",
+    "feat.title": "ゲームの特徴",
+    "feat.1.t": "シンプルな操作", "feat.1.d": "片手ですぐに始められます。",
+    "feat.2.t": "だんだん上がる難易度", "feat.2.d": "速くなるテンポと高まる緊張感。",
+    "feat.3.t": "ハイスコア更新", "feat.3.d": "自分の記録を超える達成感。",
+    "feat.4.t": "軽くてサクサク", "feat.4.d": "短い時間でも夢中になれます。",
+    "feat.5.t": "かわいいキャラクターを解放", "feat.5.d": "深く掘り進んで集めよう。",
+    "feat.6.t": "基本無料", "feat.6.d": "気軽に今すぐ楽しめます。",
+    "rec.title": "こんな方におすすめ",
+    "rec.1": "暇つぶしにぴったりのモバイルゲームを探している方",
+    "rec.2": "短くても没入感のあるアーケードゲームが好きな方",
+    "rec.3": "集中力を試してみたい方",
+    "rec.4": "インディーゲームを応援したい方",
+    "road.title": "今後のアップデート",
+    "road.1.t": "新モード・新キャラクター追加", "road.1.d": "より多彩な遊び方を準備中です。",
+    "road.2.t": "UI・エフェクトの改善", "road.2.d": "もっと見やすく、もっと気持ちよく。",
+    "road.note": "リリースは終わりではなく始まりだと考えています。プレイヤーの皆さまのフィードバックを積極的に取り入れ、これからも成長させていきます。",
+    "cta.title": "🙏 ささやかなお願い",
+    "cta.p": "リリースしたばかりなので、ひとつひとつのダウンロードとレビューが本当に大きな力になります。<br />楽しんでいただけたら、星評価 ⭐ と一言レビューをお願いします。",
+    "cta.dl": "▶ Ground Breakerをダウンロード", "cta.privacy": "🔒 プライバシーポリシー",
+    "foot.home": "ホーム", "foot.top": "トップへ ↑",
+    "shot.alt": "Ground Breaker スクリーンショット", "shot.ph": "仮スクリーンショット", "yt.label": "YouTubeでプレイ動画を見る", "yt.thumb": "Ground Breaker プレイ動画のサムネイル"
+  }
+};
+</script>
+<script src="./i18n.js"></script>
 <script>
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -295,8 +390,8 @@ const SCREENSHOTS = ["./screenshot_kr_0.webp", "./screenshot_kr_1.webp"];
 const PH = [["#7c5cff", "#22d3ee", "⛏️"], ["#ff6ec7", "#7c5cff", "🏆"], ["#22d3ee", "#10b981", "🐹"]];
 $$("[data-ph]").forEach(el => {
   const i = +el.dataset.ph, src = SCREENSHOTS[i], [a, b, e] = PH[i];
-  el.innerHTML = src ? `<img src="${src}" alt="Ground Breaker 스크린샷 ${i + 1}" loading="lazy">` :
-    `<svg viewBox="0 0 225 470" preserveAspectRatio="xMidYMid slice" role="img" aria-label="임시 스크린샷 ${i + 1}">
+  el.innerHTML = src ? `<img src="${src}" alt="${i18n.t("shot.alt")} ${i + 1}" loading="lazy">` :
+    `<svg viewBox="0 0 225 470" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${i18n.t("shot.ph")} ${i + 1}">
       <defs><linearGradient id="p${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs>
       <rect width="225" height="470" fill="url(#p${i})"/>
       <g fill="#fff" opacity=".13"><circle cx="190" cy="70" r="70"/><circle cx="30" cy="420" r="90"/><rect x="40" y="250" width="150" height="150" rx="30" transform="rotate(18 115 325)"/></g>
@@ -310,7 +405,7 @@ $$("[data-ph]").forEach(el => {
 (() => {
   const box = $(".screen.video"), id = "66s0VxUhlSU";
   if (location.protocol === "file:") {
-    box.innerHTML = `<a class="yt-fallback" href="https://youtu.be/${id}" target="_blank" rel="noopener" aria-label="YouTube에서 플레이 영상 보기"><img src="https://img.youtube.com/vi/${id}/hqdefault.jpg" alt="Ground Breaker 플레이 영상 썸네일"><span>▶</span></a>`;
+    box.innerHTML = `<a class="yt-fallback" href="https://youtu.be/${id}" target="_blank" rel="noopener" aria-label="${i18n.t("yt.label")}"><img src="https://img.youtube.com/vi/${id}/hqdefault.jpg" alt="${i18n.t("yt.thumb")}"><span>▶</span></a>`;
   } else {
     const f = $("iframe", box);
     f.src = f.src + "&origin=" + encodeURIComponent(location.origin);

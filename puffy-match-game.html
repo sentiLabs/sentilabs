@@ -11,6 +11,10 @@
   <title>말랑말랑 매치 (Puffy Match) - SentiLab (센치랩)</title>
   <meta name="description" content="말랑말랑 매치는 말랑하고 귀여운 블록을 짝지어 터뜨리는 모바일 아케이드 게임입니다. 더 빠르게 클리어하고 나만의 최고 기록에 도전하세요." />
   <link rel="canonical" href="https://sentilab.dev/puffy-match-game.html" />
+  <link rel="alternate" hreflang="ko" href="https://sentilab.dev/puffy-match-game.html" />
+  <link rel="alternate" hreflang="en" href="https://sentilab.dev/puffy-match-game.html?lang=en" />
+  <link rel="alternate" hreflang="ja" href="https://sentilab.dev/puffy-match-game.html?lang=ja" />
+  <link rel="alternate" hreflang="x-default" href="https://sentilab.dev/puffy-match-game.html" />
   <meta name="theme-color" content="#0b0d17" />
   <style>
     :root {
@@ -152,6 +156,7 @@
       .phone.l { transform: translateX(-45%) rotate(-9deg) translateY(30px); }
       .phone.r { transform: translateX(45%) rotate(9deg) translateY(30px); }
     }
+    @media (max-width: 560px) { .nav-r { gap: 4px; } .nav-r .back[data-policy] { display: none; } .back { padding: 8px 10px; } }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: none; } }
   </style>
 </head>
@@ -164,9 +169,10 @@
       <nav>
         <a href="./index.html" class="logo"><span class="logo-mark">S</span>SentiLab</a>
         <div class="nav-r">
-          <a class="back" href="./index.html#games">← 전체 게임</a>
-          <a class="back" href="./puffy_match.html">개인정보처리방침</a>
-          <button class="icon-btn" id="themeBtn" aria-label="테마 전환">🌙</button>
+          <a class="back" href="./index.html#games" data-i18n="nav.all">← 전체 게임</a>
+          <a class="back" href="./puffy_match.html" data-policy data-i18n="nav.privacy">개인정보처리방침</a>
+          <div class="lang-switch"></div>
+          <button class="icon-btn" id="themeBtn" aria-label="테마 전환" data-i18n-attr="aria-label:a11y.theme">🌙</button>
         </div>
       </nav>
     </div>
@@ -177,22 +183,22 @@
     <div class="hero">
       <div class="wrap hero-grid">
         <div>
-          <span class="badge reveal"><i></i> Google Play 출시 · 무료 플레이</span>
-          <h1 class="reveal" style="--d:.1s"><span class="grad-text">말랑말랑</span><br />매치</h1>
-          <p class="lead reveal" style="--d:.2s">말랑하고 귀여운 블록을 <b>짝지어 터뜨리는</b> 모바일 아케이드 게임. 더 빠르게 클리어하고, 나만의 최고 기록에 도전하세요.</p>
+          <span class="badge reveal"><i></i> <span data-i18n="hero.badge">Google Play 출시 · 무료 플레이</span></span>
+          <h1 class="reveal" style="--d:.1s" data-i18n="hero.title"><span class="grad-text">말랑말랑</span><br />매치</h1>
+          <p class="lead reveal" style="--d:.2s" data-i18n="hero.lead">말랑하고 귀여운 블록을 <b>짝지어 터뜨리는</b> 모바일 아케이드 게임. 더 빠르게 클리어하고, 나만의 최고 기록에 도전하세요.</p>
           <div class="cta reveal" style="--d:.3s">
-            <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.sentilab.puffymatch" target="_blank" rel="noopener">▶ Google Play에서 다운로드</a>
-            <a class="btn ghost" href="#about">게임 소개 보기</a>
+            <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.sentilab.puffymatch" target="_blank" rel="noopener" data-i18n="hero.dl">▶ Google Play에서 다운로드</a>
+            <a class="btn ghost" href="#about" data-i18n="hero.more">게임 소개 보기</a>
           </div>
-          <div class="pills reveal" style="--d:.4s"><span>매치</span><span>아케이드</span><span>타임 어택</span><span>무료</span></div>
+          <div class="pills reveal" style="--d:.4s" data-i18n="hero.pills"><span>매치</span><span>아케이드</span><span>타임 어택</span><span>무료</span></div>
         </div>
 
         <div class="visual reveal" style="--d:.2s" id="tilt">
           <div class="phone side l"><div class="screen" data-ph="0"></div></div>
           <div class="phone side r"><div class="screen" data-ph="1"></div></div>
-          <div class="phone main"><div class="screen video"><iframe src="https://www.youtube.com/embed/66s0VxUhlSU?controls=0&amp;playsinline=1&amp;rel=0" title="말랑말랑 매치 플레이 영상" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div></div>
-          <div class="fc a">⏱️ 최고 기록 도전</div>
-          <div class="fc b">🍡 말랑말랑!</div>
+          <div class="phone main"><div class="screen video"><iframe src="https://www.youtube.com/embed/66s0VxUhlSU?controls=0&amp;playsinline=1&amp;rel=0" data-i18n-attr="title:video.title" title="말랑말랑 매치 플레이 영상" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div></div>
+          <div class="fc a" data-i18n="fc.a">⏱️ 최고 기록 도전</div>
+          <div class="fc b" data-i18n="fc.b">🍡 말랑말랑!</div>
         </div>
       </div>
     </div>
@@ -201,10 +207,10 @@
     <section id="about">
       <div class="wrap">
         <div class="reveal"><div class="eyebrow">About the Game</div>
-        <h2 class="title">말랑말랑 매치는 어떤 게임인가요?</h2></div>
-        <p class="intro reveal">규칙은 단순합니다. 같은 블록을 찾아 짝지으면 <b>말랑하게 톡!</b> 하고 터집니다.
+        <h2 class="title" data-i18n="about.title">말랑말랑 매치는 어떤 게임인가요?</h2></div>
+        <p class="intro reveal" data-i18n="about.p1">규칙은 단순합니다. 같은 블록을 찾아 짝지으면 <b>말랑하게 톡!</b> 하고 터집니다.
           하지만 시간이 흐를수록 손이 바빠지고, 어느새 <b>기록 단축</b>에 빠져들게 됩니다. 스테이지를 클리어하고 재화를 모아 더 높은 기록에 도전하세요.</p>
-        <p class="intro reveal" style="margin-top:14px">“<b>한 판만 더…</b>” 이 말을 계속하게 되는 구조로 설계했습니다.</p>
+        <p class="intro reveal" style="margin-top:14px" data-i18n="about.p2">“<b>한 판만 더…</b>” 이 말을 계속하게 되는 구조로 설계했습니다.</p>
       </div>
     </section>
 
@@ -212,12 +218,12 @@
     <section id="why">
       <div class="wrap">
         <div class="reveal"><div class="eyebrow">Why</div>
-        <h2 class="title">왜 이 게임을 만들었을까?</h2></div>
+        <h2 class="title" data-i18n="why.title">왜 이 게임을 만들었을까?</h2></div>
         <div class="quote reveal">
-          <p style="margin-bottom:18px">바쁜 하루 속에서 잠깐 쉬어갈 때, 복잡한 규칙 없이 손끝만으로 기분 좋아지는 게임이 있으면 좋겠다고 생각했습니다. 그래서 저는 생각했습니다.</p>
-          <q>“보기만 해도 말랑해지는, 그런데 은근히 승부욕이 생기는 게임을 만들어보자.”</q>
-          <p>말랑말랑 매치는 이렇게 만들어졌습니다.</p>
-          <div class="principles"><span>복잡함보다 직관</span><span>운보다 손놀림</span><span>스트레스보다 힐링</span></div>
+          <p style="margin-bottom:18px" data-i18n="why.p1">바쁜 하루 속에서 잠깐 쉬어갈 때, 복잡한 규칙 없이 손끝만으로 기분 좋아지는 게임이 있으면 좋겠다고 생각했습니다. 그래서 저는 생각했습니다.</p>
+          <q data-i18n="why.quote">“보기만 해도 말랑해지는, 그런데 은근히 승부욕이 생기는 게임을 만들어보자.”</q>
+          <p data-i18n="why.p2">말랑말랑 매치는 이렇게 만들어졌습니다.</p>
+          <div class="principles" data-i18n="why.principles"><span>복잡함보다 직관</span><span>운보다 손놀림</span><span>스트레스보다 힐링</span></div>
         </div>
       </div>
     </section>
@@ -226,14 +232,14 @@
     <section id="features">
       <div class="wrap">
         <div class="reveal"><div class="eyebrow">Features</div>
-        <h2 class="title">게임 특징</h2></div>
+        <h2 class="title" data-i18n="feat.title">게임 특징</h2></div>
         <div class="grid3">
-          <div class="tile reveal"><div class="ico">👆</div><h3>직관적인 매치 플레이</h3><p>터치 한 번으로 바로 시작할 수 있어요.</p></div>
-          <div class="tile reveal" style="--d:.06s"><div class="ico">📈</div><h3>점점 어려워지는 스테이지</h3><p>클리어할수록 높아지는 도전 욕구.</p></div>
-          <div class="tile reveal" style="--d:.12s"><div class="ico">⏱️</div><h3>클리어 타임 갱신</h3><p>내 기록을 넘어서는 성취감.</p></div>
-          <div class="tile reveal" style="--d:.18s"><div class="ico">⚡</div><h3>가볍고 빠른 실행</h3><p>짧은 시간에도 몰입할 수 있어요.</p></div>
-          <div class="tile reveal" style="--d:.24s"><div class="ico">🍡</div><h3>말랑하고 귀여운 블록</h3><p>터뜨리는 손맛이 기분 좋아요.</p></div>
-          <div class="tile reveal" style="--d:.3s"><div class="ico">🆓</div><h3>무료 플레이 가능</h3><p>부담 없이 지금 바로 즐기세요.</p></div>
+          <div class="tile reveal"><div class="ico">👆</div><h3 data-i18n="feat.1.t">직관적인 매치 플레이</h3><p data-i18n="feat.1.d">터치 한 번으로 바로 시작할 수 있어요.</p></div>
+          <div class="tile reveal" style="--d:.06s"><div class="ico">📈</div><h3 data-i18n="feat.2.t">점점 어려워지는 스테이지</h3><p data-i18n="feat.2.d">클리어할수록 높아지는 도전 욕구.</p></div>
+          <div class="tile reveal" style="--d:.12s"><div class="ico">⏱️</div><h3 data-i18n="feat.3.t">클리어 타임 갱신</h3><p data-i18n="feat.3.d">내 기록을 넘어서는 성취감.</p></div>
+          <div class="tile reveal" style="--d:.18s"><div class="ico">⚡</div><h3 data-i18n="feat.4.t">가볍고 빠른 실행</h3><p data-i18n="feat.4.d">짧은 시간에도 몰입할 수 있어요.</p></div>
+          <div class="tile reveal" style="--d:.24s"><div class="ico">🍡</div><h3 data-i18n="feat.5.t">말랑하고 귀여운 블록</h3><p data-i18n="feat.5.d">터뜨리는 손맛이 기분 좋아요.</p></div>
+          <div class="tile reveal" style="--d:.3s"><div class="ico">🆓</div><h3 data-i18n="feat.6.t">무료 플레이 가능</h3><p data-i18n="feat.6.d">부담 없이 지금 바로 즐기세요.</p></div>
         </div>
       </div>
     </section>
@@ -243,22 +249,22 @@
       <div class="wrap two">
         <div>
           <div class="reveal"><div class="eyebrow">Recommended</div>
-          <h2 class="title">이런 분들에게 추천해요</h2></div>
+          <h2 class="title" data-i18n="rec.title">이런 분들에게 추천해요</h2></div>
           <ul class="list">
-            <li class="reveal">가볍게 즐길 힐링 퍼즐 게임 찾는 분</li>
-            <li class="reveal" style="--d:.06s">짧지만 몰입감 있는 매치 게임 좋아하는 분</li>
-            <li class="reveal" style="--d:.12s">클리어 타임 단축에 도전하고 싶은 분</li>
-            <li class="reveal" style="--d:.18s">인디 게임을 응원하고 싶은 분</li>
+            <li class="reveal" data-i18n="rec.1">가볍게 즐길 힐링 퍼즐 게임 찾는 분</li>
+            <li class="reveal" style="--d:.06s" data-i18n="rec.2">짧지만 몰입감 있는 매치 게임 좋아하는 분</li>
+            <li class="reveal" style="--d:.12s" data-i18n="rec.3">클리어 타임 단축에 도전하고 싶은 분</li>
+            <li class="reveal" style="--d:.18s" data-i18n="rec.4">인디 게임을 응원하고 싶은 분</li>
           </ul>
         </div>
         <div>
           <div class="reveal"><div class="eyebrow">Roadmap</div>
-          <h2 class="title">앞으로의 업데이트</h2></div>
+          <h2 class="title" data-i18n="road.title">앞으로의 업데이트</h2></div>
           <div class="roadmap">
-            <div class="road reveal"><em>🆕</em><div><b>새로운 스테이지와 블록 추가</b><span>더 다양한 플레이를 준비 중이에요.</span></div></div>
-            <div class="road reveal" style="--d:.08s"><em>✨</em><div><b>UI / 이펙트 개선</b><span>더 보기 좋고 손맛 있게.</span></div></div>
+            <div class="road reveal"><em>🆕</em><div><b data-i18n="road.1.t">새로운 스테이지와 블록 추가</b><span data-i18n="road.1.d">더 다양한 플레이를 준비 중이에요.</span></div></div>
+            <div class="road reveal" style="--d:.08s"><em>✨</em><div><b data-i18n="road.2.t">UI / 이펙트 개선</b><span data-i18n="road.2.d">더 보기 좋고 손맛 있게.</span></div></div>
           </div>
-          <p class="note reveal">출시가 끝이 아니라 시작이라고 생각합니다. 유저 피드백을 적극 반영해 계속 발전시켜 나가겠습니다.</p>
+          <p class="note reveal" data-i18n="road.note">출시가 끝이 아니라 시작이라고 생각합니다. 유저 피드백을 적극 반영해 계속 발전시켜 나가겠습니다.</p>
         </div>
       </div>
     </section>
@@ -268,11 +274,11 @@
       <div class="wrap">
         <div class="cta-box reveal">
           <div class="stars" aria-hidden="true">⭐⭐⭐⭐⭐</div>
-          <h2>🙏 작은 부탁</h2>
-          <p>출시 초기라 다운로드와 리뷰 하나하나가 정말 큰 힘이 됩니다.<br />재미있게 플레이하셨다면 별점 ⭐ 과 짧은 리뷰 한 줄 부탁드립니다.</p>
+          <h2 data-i18n="cta.title">🙏 작은 부탁</h2>
+          <p data-i18n="cta.p">출시 초기라 다운로드와 리뷰 하나하나가 정말 큰 힘이 됩니다.<br />재미있게 플레이하셨다면 별점 ⭐ 과 짧은 리뷰 한 줄 부탁드립니다.</p>
           <div class="cta">
-            <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.sentilab.puffymatch" target="_blank" rel="noopener">▶ 말랑말랑 매치 다운로드</a>
-            <a class="btn ghost" href="./puffy_match.html">🔒 개인정보처리방침</a>
+            <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.sentilab.puffymatch" target="_blank" rel="noopener" data-i18n="cta.dl">▶ 말랑말랑 매치 다운로드</a>
+            <a class="btn ghost" href="./puffy_match.html" data-policy data-i18n="cta.privacy">🔒 개인정보처리방침</a>
           </div>
         </div>
       </div>
@@ -282,10 +288,101 @@
   <footer>
     <div class="wrap foot">
       <div>© 2026 SentiLab. All Rights Reserved.</div>
-      <nav><a href="./index.html">홈</a><a href="./puffy_match.html">개인정보처리방침</a><a href="#top" onclick="scrollTo({top:0});return false">맨 위로 ↑</a></nav>
+      <nav><a href="./index.html" data-i18n="foot.home">홈</a><a href="./puffy_match.html" data-policy data-i18n="nav.privacy">개인정보처리방침</a><a href="#top" onclick="scrollTo({top:0});return false" data-i18n="foot.top">맨 위로 ↑</a></nav>
     </div>
   </footer>
 
+<script>
+/* ===== 번역 (한국어 기본 텍스트는 HTML 에 있습니다) ===== */
+window.I18N = {
+  ko: { "shot.alt": "말랑말랑 매치 스크린샷", "shot.ph": "임시 스크린샷", "yt.label": "YouTube에서 플레이 영상 보기", "yt.thumb": "말랑말랑 매치 플레이 영상 썸네일" },
+  en: {
+    "meta.title": "Puffy Match - SentiLab",
+    "meta.desc": "Puffy Match is a mobile arcade game where you match and pop soft, adorable blocks. Clear stages faster and chase your best record.",
+    "a11y.theme": "Toggle theme",
+    "nav.all": "← All Games", "nav.privacy": "Privacy Policy",
+    "hero.badge": "Out now on Google Play · Free to play",
+    "hero.title": '<span class="grad-text">Puffy</span><br />Match',
+    "hero.lead": "A mobile arcade game where you <b>match and pop</b> soft, adorable blocks. Clear stages faster and chase your personal best.",
+    "hero.dl": "▶ Get it on Google Play", "hero.more": "About the Game",
+    "hero.pills": "<span>Match</span><span>Arcade</span><span>Time Attack</span><span>Free</span>",
+    "video.title": "Puffy Match gameplay video",
+    "fc.a": "⏱️ Beat your best time", "fc.b": "🍡 So squishy!",
+    "about.title": "What is Puffy Match?",
+    "about.p1": "The rules are simple. Find matching blocks and they go <b>pop!</b> But as time ticks on, your hands get busier, and before you know it you're hooked on <b>beating your time</b>. Clear stages, collect coins and go for an even better record.",
+    "about.p2": "It's designed so you'll keep saying, “<b>Just one more round…</b>”",
+    "why.title": "Why did I make this game?",
+    "why.p1": "On a busy day, when you take a short break, I wished there were a game that could lift your mood with just your fingertips, without complicated rules. So I thought:",
+    "why.quote": "“Let's make a game that feels soft just to look at, yet quietly sparks your competitive side.”",
+    "why.p2": "That's how Puffy Match was born.",
+    "why.principles": "<span>Intuition over complexity</span><span>Quick hands over luck</span><span>Healing over stress</span>",
+    "feat.title": "Features",
+    "feat.1.t": "Intuitive Matching", "feat.1.d": "Start playing with a single tap.",
+    "feat.2.t": "Increasingly Challenging Stages", "feat.2.d": "The more you clear, the more you want to win.",
+    "feat.3.t": "Beat Your Clear Time", "feat.3.d": "The thrill of topping your own record.",
+    "feat.4.t": "Light & Fast", "feat.4.d": "Get absorbed even in a short session.",
+    "feat.5.t": "Soft, Adorable Blocks", "feat.5.d": "Popping them just feels good.",
+    "feat.6.t": "Free to Play", "feat.6.d": "Jump in now, no strings attached.",
+    "rec.title": "Recommended for",
+    "rec.1": "Anyone looking for a relaxing, casual puzzle game",
+    "rec.2": "Fans of short but immersive match games",
+    "rec.3": "Anyone who loves shaving seconds off their clear time",
+    "rec.4": "Anyone who wants to support indie games",
+    "road.title": "Upcoming Updates",
+    "road.1.t": "New stages and blocks", "road.1.d": "More ways to play are on the way.",
+    "road.2.t": "UI / effects improvements", "road.2.d": "Better looking and more satisfying.",
+    "road.note": "We see launch not as the end but as the beginning. We'll keep improving the game by actively listening to player feedback.",
+    "cta.title": "🙏 A small request",
+    "cta.p": "We've only just launched, so every download and review means a lot.<br />If you enjoyed the game, please leave a star rating ⭐ and a short review.",
+    "cta.dl": "▶ Download Puffy Match", "cta.privacy": "🔒 Privacy Policy",
+    "foot.home": "Home", "foot.top": "Back to top ↑",
+    "shot.alt": "Puffy Match screenshot", "shot.ph": "Placeholder screenshot", "yt.label": "Watch the gameplay video on YouTube", "yt.thumb": "Puffy Match gameplay video thumbnail"
+  },
+  ja: {
+    "meta.title": "もちもちマッチ (Puffy Match) - SentiLab（センチラボ）",
+    "meta.desc": "もちもちマッチは、もちもちでかわいいブロックをそろえて弾けさせるモバイルアーケードゲームです。より速くクリアして、自己ベストに挑戦しましょう。",
+    "a11y.theme": "テーマ切り替え",
+    "nav.all": "← ゲーム一覧", "nav.privacy": "プライバシーポリシー",
+    "hero.badge": "Google Playで配信中・基本無料",
+    "hero.title": '<span class="grad-text">もちもち</span><br />マッチ',
+    "hero.lead": "もちもちでかわいいブロックを<b>そろえて弾けさせる</b>モバイルアーケードゲーム。より速くクリアして、自己ベストに挑戦しましょう。",
+    "hero.dl": "▶ Google Playでダウンロード", "hero.more": "ゲーム紹介を見る",
+    "hero.pills": "<span>マッチ</span><span>アーケード</span><span>タイムアタック</span><span>無料</span>",
+    "video.title": "もちもちマッチ プレイ動画",
+    "fc.a": "⏱️ 自己ベストに挑戦", "fc.b": "🍡 もちもち！",
+    "about.title": "もちもちマッチってどんなゲーム？",
+    "about.p1": "ルールはシンプル。同じブロックを見つけてそろえると、<b>もちっとポン！</b>と弾けます。でも時間がたつほど手が忙しくなり、いつの間にか<b>タイム短縮</b>に夢中に。ステージをクリアしてコインを集め、さらに上の記録に挑戦しましょう。",
+    "about.p2": "「<b>あと1回だけ…</b>」と言い続けてしまうように設計しました。",
+    "why.title": "なぜこのゲームを作ったのか？",
+    "why.p1": "忙しい一日の中でひと息つくとき、複雑なルールなしに指先だけで気分がよくなるゲームがあればいいなと思っていました。そこで考えました。",
+    "why.quote": "「見ているだけでほっこりするのに、なぜか負けず嫌いになってしまうゲームを作ろう。」",
+    "why.p2": "もちもちマッチはこうして生まれました。",
+    "why.principles": "<span>複雑さより直感</span><span>運より手さばき</span><span>ストレスより癒し</span>",
+    "feat.title": "ゲームの特徴",
+    "feat.1.t": "直感的なマッチプレイ", "feat.1.d": "タップひとつですぐに始められます。",
+    "feat.2.t": "だんだん難しくなるステージ", "feat.2.d": "クリアするほど高まる挑戦心。",
+    "feat.3.t": "クリアタイム更新", "feat.3.d": "自分の記録を超える達成感。",
+    "feat.4.t": "軽くてサクサク", "feat.4.d": "短い時間でも夢中になれます。",
+    "feat.5.t": "もちもちでかわいいブロック", "feat.5.d": "弾ける手ごたえが気持ちいい。",
+    "feat.6.t": "基本無料", "feat.6.d": "気軽に今すぐ楽しめます。",
+    "rec.title": "こんな方におすすめ",
+    "rec.1": "気軽に遊べる癒し系パズルゲームを探している方",
+    "rec.2": "短くても没入感のあるマッチゲームが好きな方",
+    "rec.3": "クリアタイムの短縮に挑戦したい方",
+    "rec.4": "インディーゲームを応援したい方",
+    "road.title": "今後のアップデート",
+    "road.1.t": "新ステージ・新ブロック追加", "road.1.d": "より多彩な遊び方を準備中です。",
+    "road.2.t": "UI・エフェクトの改善", "road.2.d": "もっと見やすく、もっと気持ちよく。",
+    "road.note": "リリースは終わりではなく始まりだと考えています。プレイヤーの皆さまのフィードバックを積極的に取り入れ、これからも成長させていきます。",
+    "cta.title": "🙏 ささやかなお願い",
+    "cta.p": "リリースしたばかりなので、ひとつひとつのダウンロードとレビューが本当に大きな力になります。<br />楽しんでいただけたら、星評価 ⭐ と一言レビューをお願いします。",
+    "cta.dl": "▶ もちもちマッチをダウンロード", "cta.privacy": "🔒 プライバシーポリシー",
+    "foot.home": "ホーム", "foot.top": "トップへ ↑",
+    "shot.alt": "もちもちマッチ スクリーンショット", "shot.ph": "仮スクリーンショット", "yt.label": "YouTubeでプレイ動画を見る", "yt.thumb": "もちもちマッチ プレイ動画のサムネイル"
+  }
+};
+</script>
+<script src="./i18n.js"></script>
 <script>
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -295,8 +392,8 @@ const SCREENSHOTS = ["./dessert_kr_1-fs8.png", "./space_kr_1-fs8.png"];
 const PH = [["#ff6ec7", "#7c5cff", "🍡"], ["#7c5cff", "#22d3ee", "⏱️"], ["#22d3ee", "#ff6ec7", "✨"]];
 $$("[data-ph]").forEach(el => {
   const i = +el.dataset.ph, src = SCREENSHOTS[i], [a, b, e] = PH[i];
-  el.innerHTML = src ? `<img src="${src}" alt="말랑말랑 매치 스크린샷 ${i + 1}" loading="lazy">` :
-    `<svg viewBox="0 0 225 470" preserveAspectRatio="xMidYMid slice" role="img" aria-label="임시 스크린샷 ${i + 1}">
+  el.innerHTML = src ? `<img src="${src}" alt="${i18n.t("shot.alt")} ${i + 1}" loading="lazy">` :
+    `<svg viewBox="0 0 225 470" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${i18n.t("shot.ph")} ${i + 1}">
       <defs><linearGradient id="p${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs>
       <rect width="225" height="470" fill="url(#p${i})"/>
       <g fill="#fff" opacity=".13"><circle cx="190" cy="70" r="70"/><circle cx="30" cy="420" r="90"/><rect x="40" y="250" width="150" height="150" rx="30" transform="rotate(18 115 325)"/></g>
@@ -310,7 +407,7 @@ $$("[data-ph]").forEach(el => {
 (() => {
   const box = $(".screen.video"), id = "66s0VxUhlSU"; // TODO: 말랑말랑 매치 영상 ID로 교체 (현재 Ground Breaker 영상)
   if (location.protocol === "file:") {
-    box.innerHTML = `<a class="yt-fallback" href="https://youtu.be/${id}" target="_blank" rel="noopener" aria-label="YouTube에서 플레이 영상 보기"><img src="https://img.youtube.com/vi/${id}/hqdefault.jpg" alt="말랑말랑 매치 플레이 영상 썸네일"><span>▶</span></a>`;
+    box.innerHTML = `<a class="yt-fallback" href="https://youtu.be/${id}" target="_blank" rel="noopener" aria-label="${i18n.t("yt.label")}"><img src="https://img.youtube.com/vi/${id}/hqdefault.jpg" alt="${i18n.t("yt.thumb")}"><span>▶</span></a>`;
   } else {
     const f = $("iframe", box);
     f.src = f.src + "&origin=" + encodeURIComponent(location.origin);

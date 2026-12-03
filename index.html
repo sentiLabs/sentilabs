@@ -13,6 +13,10 @@
   <title>SentiLab (센치랩) - 모바일 게임 스튜디오</title>
   <meta name="description" content="SentiLab(센치랩)은 모바일 게임 및 소프트웨어를 개발하는 개발 연구소입니다." />
   <link rel="canonical" href="https://sentilab.dev/" />
+  <link rel="alternate" hreflang="ko" href="https://sentilab.dev/" />
+  <link rel="alternate" hreflang="en" href="https://sentilab.dev/?lang=en" />
+  <link rel="alternate" hreflang="ja" href="https://sentilab.dev/?lang=ja" />
+  <link rel="alternate" hreflang="x-default" href="https://sentilab.dev/" />
   <meta name="theme-color" content="#0b0d17" />
   <style>
     :root {
@@ -232,10 +236,11 @@
           <a class="link" href="#privacy">Privacy</a>
           <a class="link" href="#contact">Contact</a>
           <div class="nav-tools">
-            <button class="icon-btn" id="themeBtn" aria-label="테마 전환">🌙</button>
+            <div class="lang-switch"></div>
+            <button class="icon-btn" id="themeBtn" aria-label="테마 전환" data-i18n-attr="aria-label:a11y.theme">🌙</button>
           </div>
         </div>
-        <button class="icon-btn menu-btn" id="menuBtn" aria-label="메뉴">☰</button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="메뉴" data-i18n-attr="aria-label:a11y.menu">☰</button>
       </nav>
     </div>
   </header>
@@ -245,20 +250,20 @@
     <div class="hero">
       <div class="wrap hero-grid">
         <div>
-          <span class="badge reveal"><i></i> 새로운 게임을 만들고 있어요</span>
+          <span class="badge reveal"><i></i> <span data-i18n="hero.badge">새로운 게임을 만들고 있어요</span></span>
           <h1 class="reveal" style="--d:.1s">
-            <span class="grad-text">센치랩</span>이 만드는<br />
+            <span data-i18n="hero.title"><span class="grad-text">센치랩</span>이 만드는<br /></span>
             <span class="rotator" id="rotator"></span>
           </h1>
-          <p class="lead reveal" style="--d:.2s">SentiLab은 단순하지만 깊이 있는 재미를 추구하는 모바일 게임 & 소프트웨어 개발 연구소입니다.</p>
+          <p class="lead reveal" style="--d:.2s" data-i18n="hero.lead">SentiLab은 단순하지만 깊이 있는 재미를 추구하는 모바일 게임 & 소프트웨어 개발 연구소입니다.</p>
           <div class="cta reveal" style="--d:.3s">
-            <a class="btn primary magnetic" href="#games">게임 둘러보기 →</a>
-            <a class="btn ghost magnetic" href="#privacy">개인정보처리방침</a>
+            <a class="btn primary magnetic" href="#games" data-i18n="hero.cta1">게임 둘러보기 →</a>
+            <a class="btn ghost magnetic" href="#privacy" data-i18n="hero.cta2">개인정보처리방침</a>
           </div>
           <div class="stats reveal" style="--d:.4s">
-            <div class="stat"><b data-count="2">0</b><span>출시 게임</span></div>
-            <div class="stat"><b data-count="100" data-suffix="%">0</b><span>인디 제작</span></div>
-            <div class="stat"><b data-count="3" data-suffix="+">0</b><span>진행 중 프로젝트</span></div>
+            <div class="stat"><b data-count="2">0</b><span data-i18n="stat.1">출시 게임</span></div>
+            <div class="stat"><b data-count="100" data-suffix="%">0</b><span data-i18n="stat.2">인디 제작</span></div>
+            <div class="stat"><b data-count="3" data-suffix="+">0</b><span data-i18n="stat.3">진행 중 프로젝트</span></div>
           </div>
         </div>
 
@@ -266,8 +271,8 @@
           <div class="orb"></div>
           <div class="float-card fc1"><em>⛏️</em><div>Ground Breaker<small>Mining Game</small></div></div>
           <div class="float-card fc2"><em>🎮</em><div>Mobile First<small>iOS · Android</small></div></div>
-          <div class="float-card fc3"><em>🔒</em><div>Privacy Ready<small>투명한 정책</small></div></div>
-          <div class="float-card fc4"><em>🍡</em><div>말랑말랑 매치<small>3 Match Game</small></div></div>
+          <div class="float-card fc3"><em>🔒</em><div>Privacy Ready<small data-i18n="fc.privacy">투명한 정책</small></div></div>
+          <div class="float-card fc4"><em>🍡</em><div><span data-i18n="game.puffy">말랑말랑 매치</span><small>3 Match Game</small></div></div>
         </div>
       </div>
       <div class="scroll-hint" aria-hidden="true"></div>
@@ -281,8 +286,8 @@
     <section id="games">
       <div class="wrap">
         <div class="reveal"><div class="eyebrow">Our Games</div>
-        <h2 class="title">센치랩의 게임</h2>
-        <p class="sub">짧게 즐겨도 오래 기억에 남는 게임을 만듭니다.</p></div>
+        <h2 class="title" data-i18n="games.title">센치랩의 게임</h2>
+        <p class="sub" data-i18n="games.sub">짧게 즐겨도 오래 기억에 남는 게임을 만듭니다.</p></div>
         <div class="games" id="gamesGrid"></div>
         <noscript><p><a href="./ground-breaker.html">GroundBreaker 개인정보처리방침</a> · <a href="./puffy_match.html">말랑말랑 매치 개인정보처리방침</a></p></noscript>
       </div>
@@ -292,12 +297,12 @@
     <section id="about">
       <div class="wrap">
         <div class="reveal"><div class="eyebrow">About</div>
-        <h2 class="title">작지만 단단하게,<br />재미에 집중합니다</h2>
-        <p class="sub">센치랩은 아이디어를 빠르게 실험하고, 플레이어의 피드백으로 다듬어가는 작은 스튜디오입니다.</p></div>
+        <h2 class="title" data-i18n="about.title">작지만 단단하게,<br />재미에 집중합니다</h2>
+        <p class="sub" data-i18n="about.sub">센치랩은 아이디어를 빠르게 실험하고, 플레이어의 피드백으로 다듬어가는 작은 스튜디오입니다.</p></div>
         <div class="about-grid">
-          <div class="feature reveal"><div class="ico">🎯</div><h3>단순하지만 깊게</h3><p>누구나 바로 시작할 수 있고, 하면 할수록 깊어지는 게임플레이를 지향합니다.</p></div>
-          <div class="feature reveal" style="--d:.1s"><div class="ico">⚡</div><h3>빠른 실험</h3><p>작은 프로토타입으로 재미를 먼저 검증하고, 빠르게 개선해 나갑니다.</p></div>
-          <div class="feature reveal" style="--d:.2s"><div class="ico">🤝</div><h3>투명한 운영</h3><p>플레이어의 개인정보를 소중히 다루며, 모든 정책을 공개적으로 안내합니다.</p></div>
+          <div class="feature reveal"><div class="ico">🎯</div><h3 data-i18n="about.f1.t">단순하지만 깊게</h3><p data-i18n="about.f1.d">누구나 바로 시작할 수 있고, 하면 할수록 깊어지는 게임플레이를 지향합니다.</p></div>
+          <div class="feature reveal" style="--d:.1s"><div class="ico">⚡</div><h3 data-i18n="about.f2.t">빠른 실험</h3><p data-i18n="about.f2.d">작은 프로토타입으로 재미를 먼저 검증하고, 빠르게 개선해 나갑니다.</p></div>
+          <div class="feature reveal" style="--d:.2s"><div class="ico">🤝</div><h3 data-i18n="about.f3.t">투명한 운영</h3><p data-i18n="about.f3.d">플레이어의 개인정보를 소중히 다루며, 모든 정책을 공개적으로 안내합니다.</p></div>
         </div>
       </div>
     </section>
@@ -306,8 +311,8 @@
     <section id="privacy">
       <div class="wrap">
         <div class="reveal"><div class="eyebrow">Privacy</div>
-        <h2 class="title">개인정보처리방침</h2>
-        <p class="sub">센치랩에서 출시한 서비스별 개인정보처리방침을 확인하실 수 있습니다.</p></div>
+        <h2 class="title" data-i18n="privacy.title">개인정보처리방침</h2>
+        <p class="sub" data-i18n="privacy.sub">센치랩에서 출시한 서비스별 개인정보처리방침을 확인하실 수 있습니다.</p></div>
         <div class="policy-list" id="policyList"></div>
       </div>
     </section>
@@ -316,9 +321,9 @@
     <section id="contact">
       <div class="wrap">
         <div class="cta-box reveal">
-          <h2>함께 이야기해요 👋</h2>
-          <p>문의, 제안, 피드백은 언제든 환영합니다.</p>
-          <a class="btn primary magnetic" href="mailto:support@sentilab.dev">메일 보내기</a>
+          <h2 data-i18n="contact.title">함께 이야기해요 👋</h2>
+          <p data-i18n="contact.sub">문의, 제안, 피드백은 언제든 환영합니다.</p>
+          <a class="btn primary magnetic" href="mailto:support@sentilab.dev" data-i18n="contact.btn">메일 보내기</a>
         </div>
       </div>
     </section>
@@ -327,17 +332,85 @@
   <footer>
     <div class="wrap foot">
       <div>© 2026 SentiLab. All Rights Reserved.</div>
-      <a href="#top">맨 위로 ↑</a>
+      <a href="#top" data-i18n="footer.top">맨 위로 ↑</a>
     </div>
   </footer>
 
 <script>
-/* ===== 게임 데이터: 새 게임을 출시할 때 여기에 항목만 추가하세요 ===== */
+/* ===== 번역 (한국어 기본 텍스트는 HTML 에 있습니다) ===== */
+window.I18N = {
+  ko: {
+    rotator: ["재미있는 게임", "가벼운 모험", "깊이 있는 경험", "다음 이야기"],
+    "card.more": "자세히 보기", "card.privacy": "🔒 개인정보처리방침",
+    "soon.desc": "다음 게임을 준비하고 있어요", "policy.label": "개인정보처리방침 (Privacy Policy)",
+    "img.placeholder": "임시 이미지"
+  },
+  en: {
+    "meta.title": "SentiLab - Mobile Game Studio",
+    "meta.desc": "SentiLab is an indie studio that develops mobile games and software.",
+    "a11y.theme": "Toggle theme", "a11y.menu": "Menu",
+    "hero.badge": "Building something new",
+    "hero.title": '<span class="grad-text">SentiLab</span> creates<br />',
+    rotator: ["fun games", "light adventures", "deep experiences", "the next story"],
+    "hero.lead": "SentiLab is a mobile game & software studio that pursues simple yet deeply engaging fun.",
+    "hero.cta1": "Explore Games →", "hero.cta2": "Privacy Policy",
+    "stat.1": "Games Released", "stat.2": "Indie Made", "stat.3": "Projects in Progress",
+    "fc.privacy": "Transparent Policies",
+    "game.puffy": "Puffy Match",
+    "games.title": "Our Games", "games.sub": "We make games that are quick to play and long to remember.",
+    "about.title": "Small but solid,<br />focused on fun",
+    "about.sub": "SentiLab is a small studio that experiments with ideas quickly and polishes them with player feedback.",
+    "about.f1.t": "Simple yet Deep", "about.f1.d": "Gameplay anyone can pick up instantly, and that gets deeper the more you play.",
+    "about.f2.t": "Rapid Experiments", "about.f2.d": "We validate the fun with small prototypes first, then iterate quickly.",
+    "about.f3.t": "Transparent Operation", "about.f3.d": "We treat players' personal information with care and disclose all our policies openly.",
+    "privacy.title": "Privacy Policy", "privacy.sub": "Find the privacy policy for each service released by SentiLab.",
+    "contact.title": "Let's talk 👋", "contact.sub": "Questions, suggestions and feedback are always welcome.", "contact.btn": "Send an Email",
+    "footer.top": "Back to top ↑",
+    "card.more": "Learn More", "card.privacy": "🔒 Privacy Policy",
+    "soon.desc": "Our next game is on the way", "policy.label": "Privacy Policy",
+    "img.placeholder": "placeholder image"
+  },
+  ja: {
+    "meta.title": "SentiLab（センチラボ）- モバイルゲームスタジオ",
+    "meta.desc": "SentiLab（センチラボ）は、モバイルゲームとソフトウェアを開発するインディースタジオです。",
+    "a11y.theme": "テーマ切り替え", "a11y.menu": "メニュー",
+    "hero.badge": "新しいゲームを制作中です",
+    "hero.title": '<span class="grad-text">SentiLab</span>がつくる<br />',
+    rotator: ["楽しいゲーム", "気軽な冒険", "奥深い体験", "次の物語"],
+    "hero.lead": "SentiLabは、シンプルなのに奥深い楽しさを追求するモバイルゲーム＆ソフトウェア開発スタジオです。",
+    "hero.cta1": "ゲームを見る →", "hero.cta2": "プライバシーポリシー",
+    "stat.1": "リリース済みゲーム", "stat.2": "インディー制作", "stat.3": "進行中のプロジェクト",
+    "fc.privacy": "透明なポリシー",
+    "game.puffy": "もちもちマッチ",
+    "games.title": "SentiLabのゲーム", "games.sub": "短く遊んでも、長く心に残るゲームをつくっています。",
+    "about.title": "小さくても、しっかりと。<br />楽しさに集中します",
+    "about.sub": "SentiLabは、アイデアを素早く試し、プレイヤーのフィードバックで磨き上げていく小さなスタジオです。",
+    "about.f1.t": "シンプルなのに奥深く", "about.f1.d": "誰でもすぐに始められて、遊ぶほど奥深くなるゲームプレイを目指しています。",
+    "about.f2.t": "素早い実験", "about.f2.d": "小さなプロトタイプでまず楽しさを検証し、素早く改善していきます。",
+    "about.f3.t": "透明な運営", "about.f3.d": "プレイヤーの個人情報を大切に扱い、すべてのポリシーを公開しています。",
+    "privacy.title": "プライバシーポリシー", "privacy.sub": "SentiLabがリリースしたサービスごとのプライバシーポリシーをご確認いただけます。",
+    "contact.title": "お気軽にご連絡ください 👋", "contact.sub": "お問い合わせ、ご提案、フィードバックはいつでも歓迎です。", "contact.btn": "メールを送る",
+    "footer.top": "トップへ ↑",
+    "card.more": "詳しく見る", "card.privacy": "🔒 プライバシーポリシー",
+    "soon.desc": "次のゲームを準備中です", "policy.label": "プライバシーポリシー",
+    "img.placeholder": "仮画像"
+  }
+};
+</script>
+<script src="./i18n.js"></script>
+<script>
+/* ===== 게임 데이터: 새 게임을 출시할 때 여기에 항목만 추가하세요 =====
+ * name / desc 는 { ko, en, ja } 로 언어별 문구를 적습니다. */
 const GAMES = [
   {
-    name: "GroundBreaker",
+    id: "ground-breaker",
+    name: { ko: "GroundBreaker", en: "GroundBreaker", ja: "GroundBreaker" },
     tag: "Mining · Casual",
-    desc: "단순하지만 깊이 있는 재미를 통해 최고의 광부가 되어보세요.",
+    desc: {
+      ko: "단순하지만 깊이 있는 재미를 통해 최고의 광부가 되어보세요.",
+      en: "Become the best miner through simple yet deeply engaging gameplay.",
+      ja: "シンプルなのに奥深い楽しさで、最高の鉱夫を目指しましょう。"
+    },
     page: "./ground-breaker-game.html",  // 게임 페이지
     privacy: "./ground-breaker.html",    // 개인정보처리방침
     image: "",                           // 실제 이미지 경로 (비워두면 임시 이미지 표시)
@@ -345,9 +418,14 @@ const GAMES = [
     emoji: "⛏️"
   },
   {
-    name: "말랑말랑 매치",
+    id: "puffy-match",
+    name: { ko: "말랑말랑 매치", en: "Puffy Match", ja: "もちもちマッチ" },
     tag: "Match · Arcade",
-    desc: "말랑하고 귀여운 블록을 짝지어 터뜨리며 최고 기록에 도전하세요.",
+    desc: {
+      ko: "말랑하고 귀여운 블록을 짝지어 터뜨리며 최고 기록에 도전하세요.",
+      en: "Match and pop soft, adorable blocks and chase your best record.",
+      ja: "もちもちでかわいいブロックをそろえて弾けさせ、ベスト記録に挑戦しよう。"
+    },
     page: "./puffy-match-game.html",     // 게임 페이지
     privacy: "./puffy_match.html",       // 개인정보처리방침
     image: "",                           // 실제 이미지 경로 (비워두면 임시 이미지 표시)
@@ -358,56 +436,69 @@ const GAMES = [
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const t = k => i18n.t(k);
+const L = v => (v && typeof v === "object") ? (v[i18n.lang] || v.ko) : v;  // 언어별 값 선택
+const withLang = url => i18n.lang === "ko" ? url : url + "?lang=" + i18n.lang;
 
 /* 임시 이미지(SVG) */
 function placeholder(g) {
   const [a, b] = g.colors || ["#7c5cff", "#22d3ee"];
-  const gid = "g-" + g.name.replace(/\s+/g, "-");  // 공백이 있으면 url(#id) 참조가 깨지므로 치환
-  return `<svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${g.name} 임시 이미지">
+  const gid = "g-" + g.id;
+  return `<svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(L(g.name))} ${t("img.placeholder")}">
     <defs><linearGradient id="${gid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs>
     <rect width="640" height="400" fill="url(#${gid})"/>
     <g fill="#fff" opacity=".12"><circle cx="540" cy="70" r="110"/><circle cx="90" cy="360" r="140"/><rect x="250" y="230" width="220" height="220" rx="40" transform="rotate(20 360 340)"/></g>
     <text x="320" y="215" text-anchor="middle" font-size="96">${g.emoji || "🎮"}</text>
-    <text x="320" y="285" text-anchor="middle" font-size="22" font-family="sans-serif" font-weight="700" fill="#fff" opacity=".85">${g.name}</text>
+    <text x="320" y="285" text-anchor="middle" font-size="22" font-family="sans-serif" font-weight="700" fill="#fff" opacity=".85">${esc(L(g.name))}</text>
     <text x="320" y="318" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#fff" opacity=".6">PLACEHOLDER IMAGE</text>
   </svg>`;
 }
 
-/* 렌더링 */
+/* 렌더링 (언어가 바뀔 때마다 다시 그림) */
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-$("#gamesGrid").innerHTML = GAMES.map((g, i) => `
-  <article class="card reveal" style="--d:${i * .1}s">
-    <div class="thumb"><span class="tag">${esc(g.tag)}</span>${g.image ? `<img src="${esc(g.image)}" alt="${esc(g.name)}" loading="lazy">` : placeholder(g)}</div>
-    <div class="card-body">
-      <h3>${esc(g.name)}</h3><p>${esc(g.desc)}</p>
-      <div class="card-actions">
-        <a class="chip main" href="${esc(g.page)}">자세히 보기</a>
-        <a class="chip" href="${esc(g.privacy)}">🔒 개인정보처리방침</a>
+let rendered = false;
+function render() {
+  const shown = rendered ? " in" : "";  // 이미 등장 애니메이션이 끝난 뒤에는 바로 표시
+  $("#gamesGrid").innerHTML = GAMES.map((g, i) => `
+    <article class="card reveal${shown}" style="--d:${i * .1}s">
+      <div class="thumb"><span class="tag">${esc(g.tag)}</span>${g.image ? `<img src="${esc(g.image)}" alt="${esc(L(g.name))}" loading="lazy">` : placeholder(g)}</div>
+      <div class="card-body">
+        <h3>${esc(L(g.name))}</h3><p>${esc(L(g.desc))}</p>
+        <div class="card-actions">
+          <a class="chip main" href="${esc(withLang(g.page))}">${t("card.more")}</a>
+          <a class="chip" href="${esc(g.privacy + i18n.policyHash())}">${t("card.privacy")}</a>
+        </div>
       </div>
-    </div>
-  </article>`).join("") + `
-  <article class="card soon reveal" style="--d:${GAMES.length * .1}s"><div><div class="plus">＋</div><h3>Coming Soon</h3><p>다음 게임을 준비하고 있어요</p></div></article>`;
+    </article>`).join("") + `
+    <article class="card soon reveal${shown}" style="--d:${GAMES.length * .1}s"><div><div class="plus">＋</div><h3>Coming Soon</h3><p>${t("soon.desc")}</p></div></article>`;
 
-$("#policyList").innerHTML = GAMES.map((g, i) => `
-  <a class="policy-item reveal" style="--d:${i * .08}s" href="${esc(g.privacy)}">
-    <div class="l"><span class="i">${g.emoji || "🎮"}</span><div><b>${esc(g.name)}</b><small>개인정보처리방침 (Privacy Policy)</small></div></div>
-    <span class="arrow">→</span>
-  </a>`).join("");
+  $("#policyList").innerHTML = GAMES.map((g, i) => `
+    <a class="policy-item reveal${shown}" style="--d:${i * .08}s" href="${esc(g.privacy + i18n.policyHash())}">
+      <div class="l"><span class="i">${g.emoji || "🎮"}</span><div><b>${esc(L(g.name))}</b><small>${t("policy.label")}</small></div></div>
+      <span class="arrow">→</span>
+    </a>`).join("");
 
-$("#marquee").innerHTML = [...Array(2)].map(() =>
-  ["SentiLab", "Mobile Games", "Indie Studio", ...GAMES.map(g => g.name), "Play · Create · Share"].map(t => `<span>${esc(t)}</span>`).join("")
-).join("");
+  $("#marquee").innerHTML = [...Array(2)].map(() =>
+    ["SentiLab", "Mobile Games", "Indie Studio", ...GAMES.map(g => L(g.name)), "Play · Create · Share"].map(s => `<span>${esc(s)}</span>`).join("")
+  ).join("");
+}
+render();
 
 /* 타이핑 로테이터 */
 (() => {
-  const words = ["재미있는 게임", "가벼운 모험", "깊이 있는 경험", "다음 이야기"];
   const el = $("#rotator"); let w = 0, c = 0, del = false;
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { el.textContent = words[0]; return; }
+  const words = () => t("rotator");
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    el.textContent = words()[0];
+    i18n.onChange(() => el.textContent = words()[0]);
+    return;
+  }
+  i18n.onChange(() => { w = 0; c = 0; del = false; });  // 언어 변경 시 처음부터
   (function tick() {
-    const word = words[w];
+    const list = words(), word = list[w % list.length];
     el.textContent = word.slice(0, c);
     if (!del && c === word.length) { del = true; return setTimeout(tick, 1600); }
-    if (del && c === 0) { del = false; w = (w + 1) % words.length; }
+    if (del && c === 0) { del = false; w = (w + 1) % list.length; }
     c += del ? -1 : 1;
     setTimeout(tick, del ? 40 : 90);
   })();
@@ -442,6 +533,7 @@ const revObs = new IntersectionObserver(es => es.forEach(e => {
   });
 }), { threshold: .15 });
 $$(".reveal").forEach(el => revObs.observe(el));
+rendered = true;
 
 /* 커서 글로우 */
 const glow = $("#glow");
@@ -456,7 +548,8 @@ function tilt(el, max) {
   });
   el.addEventListener("pointerleave", () => el.style.transform = "");
 }
-if (matchMedia("(hover:hover)").matches) {
+const canHover = matchMedia("(hover:hover)").matches;
+if (canHover) {
   $$(".card:not(.soon)").forEach(c => tilt(c, 8));
   tilt($("#tilt"), 14);
   /* 마그네틱 버튼 */
@@ -468,6 +561,13 @@ if (matchMedia("(hover:hover)").matches) {
     b.addEventListener("pointerleave", () => b.style.transform = "");
   });
 }
+
+/* 언어 변경 시 게임 카드 등을 다시 그림 */
+i18n.onChange(() => {
+  render();
+  $$(".reveal:not(.in)").forEach(el => revObs.observe(el));
+  if (canHover) $$(".card:not(.soon)").forEach(c => tilt(c, 8));
+});
 
 /* 테마 */
 const root = document.documentElement, themeBtn = $("#themeBtn");
