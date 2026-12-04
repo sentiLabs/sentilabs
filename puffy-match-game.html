@@ -196,7 +196,7 @@
         <div class="visual reveal" style="--d:.2s" id="tilt">
           <div class="phone side l"><div class="screen" data-ph="0"></div></div>
           <div class="phone side r"><div class="screen" data-ph="1"></div></div>
-          <div class="phone main"><div class="screen video"><iframe src="https://www.youtube.com/embed/66s0VxUhlSU?controls=0&amp;playsinline=1&amp;rel=0" data-i18n-attr="title:video.title" title="말랑말랑 매치 플레이 영상" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div></div>
+          <div class="phone main"><div class="screen video"><iframe src="https://www.youtube.com/embed/8hS3Uq4_l44?controls=0&amp;playsinline=1&amp;rel=0" data-i18n-attr="title:video.title" title="말랑말랑 매치 플레이 영상" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div></div>
           <div class="fc a" data-i18n="fc.a">⏱️ 최고 기록 도전</div>
           <div class="fc b" data-i18n="fc.b">🍡 말랑말랑!</div>
         </div>
@@ -405,7 +405,7 @@ $$("[data-ph]").forEach(el => {
 
 /* 유튜브 영상: file:// 로 직접 열면 Referer가 없어 오류 153이 발생하므로 썸네일+링크로 대체 */
 (() => {
-  const box = $(".screen.video"), id = "66s0VxUhlSU"; // TODO: 말랑말랑 매치 영상 ID로 교체 (현재 Ground Breaker 영상)
+  const box = $(".screen.video"), id = "8hS3Uq4_l44"; 
   if (location.protocol === "file:") {
     box.innerHTML = `<a class="yt-fallback" href="https://youtu.be/${id}" target="_blank" rel="noopener" aria-label="${i18n.t("yt.label")}"><img src="https://img.youtube.com/vi/${id}/hqdefault.jpg" alt="${i18n.t("yt.thumb")}"><span>▶</span></a>`;
   } else {
