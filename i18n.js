@@ -11,7 +11,10 @@
  *     ko 에는 HTML 에 없는 값(배열 등)만 넣으면 되고, 나머지는 HTML 에서 자동으로 읽어옵니다.
  *  5) 언어 전환 버튼: <div class="lang-switch"></div> 를 두면 자동으로 채워집니다.
  *
- * 언어 결정 순서: URL ?lang= → 저장된 선택(localStorage) → 브라우저 언어 → 한국어
+ * 언어 결정 순서: URL ?lang= → 저장된 선택(localStorage) → 한국어
+ *  - 브라우저 언어로 자동 전환하지 않습니다. 검색엔진(Googlebot)은 영어 환경으로 렌더링하므로
+ *    자동 전환하면 한국어 페이지가 영어로 색인될 수 있습니다.
+ *  - canonical 은 주소의 ?lang= 에 맞춰 자동으로 바뀝니다 (예: /?lang=en → canonical /?lang=en).
  * ===================================================================== */
 (function () {
   const LANGS = ["ko", "en", "ja"];
@@ -40,11 +43,16 @@
     const q = new URLSearchParams(location.search).get("lang");
     if (LANGS.includes(q)) return q;
     try { const s = localStorage.getItem("lang"); if (LANGS.includes(s)) return s; } catch {}
-    for (const n of navigator.languages || [navigator.language || ""]) {
-      const p = String(n).toLowerCase().slice(0, 2);
-      if (LANGS.includes(p)) return p;
-    }
     return "ko";
+  }
+
+  /* canonical: 주소에 ?lang=en|ja 가 있으면 그 주소를, 아니면 기본(한국어) 주소를 가리킵니다 */
+  const canon = document.querySelector('link[rel="canonical"]');
+  const canonBase = canon ? canon.getAttribute("href").split("?")[0] : "";
+  function syncCanonical() {
+    if (!canon) return;
+    const q = new URLSearchParams(location.search).get("lang");
+    canon.setAttribute("href", canonBase + (q && q !== "ko" && LANGS.includes(q) ? "?lang=" + q : ""));
   }
 
   const listeners = [];
@@ -73,6 +81,7 @@
         const u = new URL(location.href);
         if (u.searchParams.has("lang")) { u.searchParams.set("lang", lang); history.replaceState(null, "", u); }
       }
+      syncCanonical();
       listeners.forEach(fn => fn(lang));
     }
   };

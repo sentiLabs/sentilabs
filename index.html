@@ -10,13 +10,63 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
-  <title>SentiLab (센치랩) - 모바일 게임 스튜디오</title>
-  <meta name="description" content="SentiLab(센치랩)은 모바일 게임 및 소프트웨어를 개발하는 개발 연구소입니다." />
+  <title>SentiLab (센치랩) - 인디 모바일 게임 스튜디오</title>
+  <meta name="description" content="SentiLab(센치랩)은 도트 채굴 아케이드 게임 &#39;그라운드 브레이커(Ground Breaker)&#39;와 귀여운 타일 매치 퍼즐 &#39;말랑말랑 매치(Puffy Match)&#39;를 만든 인디 모바일 게임 스튜디오입니다." />
   <link rel="canonical" href="https://sentilab.dev/" />
   <link rel="alternate" hreflang="ko" href="https://sentilab.dev/" />
   <link rel="alternate" hreflang="en" href="https://sentilab.dev/?lang=en" />
   <link rel="alternate" hreflang="ja" href="https://sentilab.dev/?lang=ja" />
   <link rel="alternate" hreflang="x-default" href="https://sentilab.dev/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SentiLab" />
+  <meta property="og:title" content="SentiLab (센치랩) - 인디 모바일 게임 스튜디오" />
+  <meta property="og:description" content="SentiLab(센치랩)은 도트 채굴 아케이드 게임 &#39;그라운드 브레이커(Ground Breaker)&#39;와 귀여운 타일 매치 퍼즐 &#39;말랑말랑 매치(Puffy Match)&#39;를 만든 인디 모바일 게임 스튜디오입니다." />
+  <meta property="og:url" content="https://sentilab.dev/" />
+  <meta property="og:image" content="https://sentilab.dev/favicon-512.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="SentiLab 로고" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="SentiLab (센치랩) - 인디 모바일 게임 스튜디오" />
+  <meta name="twitter:description" content="SentiLab(센치랩)은 도트 채굴 아케이드 게임 &#39;그라운드 브레이커(Ground Breaker)&#39;와 귀여운 타일 매치 퍼즐 &#39;말랑말랑 매치(Puffy Match)&#39;를 만든 인디 모바일 게임 스튜디오입니다." />
+  <meta name="twitter:image" content="https://sentilab.dev/favicon-512.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://sentilab.dev/#org",
+        "name": "SentiLab",
+        "url": "https://sentilab.dev/",
+        "alternateName": [
+          "센치랩",
+          "センチラボ"
+        ],
+        "logo": "https://sentilab.dev/favicon-512.png",
+        "email": "support@sentilab.dev"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://sentilab.dev/#website",
+        "name": "SentiLab",
+        "alternateName": "센치랩",
+        "url": "https://sentilab.dev/",
+        "inLanguage": [
+          "ko",
+          "en",
+          "ja"
+        ],
+        "publisher": {
+          "@id": "https://sentilab.dev/#org"
+        }
+      }
+    ]
+  }
+  </script>
   <meta name="theme-color" content="#0b0d17" />
   <style>
     :root {
@@ -152,7 +202,7 @@
     .card:hover { border-color: rgba(124,92,255,.5); box-shadow: var(--shadow); }
     .card:hover::before { opacity: 1; }
     .thumb { position: relative; aspect-ratio: 16/10; overflow: hidden; }
-    .thumb svg, .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s ease; }
+    .thumb svg, .thumb img { width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, center); display: block; transition: transform .6s ease; }
     .card:hover .thumb svg, .card:hover .thumb img { transform: scale(1.07); }
     .tag { position: absolute; top: 14px; left: 14px; z-index: 2; padding: 4px 12px; font-size: 12px; font-weight: 600; background: rgba(0,0,0,.55); color: #fff; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-radius: 999px; }
     .card-body { padding: 24px; position: relative; z-index: 2; }
@@ -288,8 +338,18 @@
         <div class="reveal"><div class="eyebrow">Our Games</div>
         <h2 class="title" data-i18n="games.title">센치랩의 게임</h2>
         <p class="sub" data-i18n="games.sub">짧게 즐겨도 오래 기억에 남는 게임을 만듭니다.</p></div>
-        <div class="games" id="gamesGrid"></div>
-        <noscript><p><a href="./ground-breaker.html">GroundBreaker 개인정보처리방침</a> · <a href="./puffy_match.html">말랑말랑 매치 개인정보처리방침</a></p></noscript>
+        <div class="games" id="gamesGrid">
+        <article class="card">
+          <div class="thumb"><span class="tag">Mining · Casual</span><img src="/screenshot_kr_0.webp" alt="Ground Breaker 게임 화면" loading="lazy"></div>
+          <div class="card-body"><h3>Ground Breaker</h3><p>단순하지만 깊이 있는 재미를 통해 최고의 광부가 되어보세요.</p>
+            <div class="card-actions"><a class="chip main" href="/ground-breaker-game">자세히 보기</a><a class="chip" href="/ground-breaker#ko">🔒 개인정보처리방침</a></div></div>
+        </article>
+        <article class="card">
+          <div class="thumb"><span class="tag">Match · Arcade</span><img src="/dessert_kr_1-fs8.png" alt="말랑말랑 매치 게임 화면" loading="lazy"></div>
+          <div class="card-body"><h3>말랑말랑 매치</h3><p>말랑하고 귀여운 블록을 짝지어 터뜨리며 최고 기록에 도전하세요.</p>
+            <div class="card-actions"><a class="chip main" href="/puffy-match-game">자세히 보기</a><a class="chip" href="/puffy_match#ko">🔒 개인정보처리방침</a></div></div>
+        </article>
+        </div>
       </div>
     </section>
 
@@ -313,7 +373,10 @@
         <div class="reveal"><div class="eyebrow">Privacy</div>
         <h2 class="title" data-i18n="privacy.title">개인정보처리방침</h2>
         <p class="sub" data-i18n="privacy.sub">센치랩에서 출시한 서비스별 개인정보처리방침을 확인하실 수 있습니다.</p></div>
-        <div class="policy-list" id="policyList"></div>
+        <div class="policy-list" id="policyList">
+          <a class="policy-item" href="/ground-breaker#ko"><div class="l"><span class="i">⛏️</span><div><b>Ground Breaker</b><small>개인정보처리방침 (Privacy Policy)</small></div></div><span class="arrow">→</span></a>
+          <a class="policy-item" href="/puffy_match#ko"><div class="l"><span class="i">🍡</span><div><b>말랑말랑 매치</b><small>개인정보처리방침 (Privacy Policy)</small></div></div><span class="arrow">→</span></a>
+        </div>
       </div>
     </section>
 
@@ -346,8 +409,8 @@ window.I18N = {
     "img.placeholder": "임시 이미지"
   },
   en: {
-    "meta.title": "SentiLab - Mobile Game Studio",
-    "meta.desc": "SentiLab is an indie studio that develops mobile games and software.",
+    "meta.title": "SentiLab - Indie Mobile Game Studio",
+    "meta.desc": "SentiLab is an indie mobile game studio behind Ground Breaker, a pixel-art mining arcade game, and Puffy Match, a cute tile-matching puzzle game.",
     "a11y.theme": "Toggle theme", "a11y.menu": "Menu",
     "hero.badge": "Building something new",
     "hero.title": '<span class="grad-text">SentiLab</span> creates<br />',
@@ -371,8 +434,8 @@ window.I18N = {
     "img.placeholder": "placeholder image"
   },
   ja: {
-    "meta.title": "SentiLab（センチラボ）- モバイルゲームスタジオ",
-    "meta.desc": "SentiLab（センチラボ）は、モバイルゲームとソフトウェアを開発するインディースタジオです。",
+    "meta.title": "SentiLab（センチラボ）- インディーモバイルゲームスタジオ",
+    "meta.desc": "SentiLab（センチラボ）は、ドット絵採掘アーケードゲーム「Ground Breaker」と、かわいいタイルマッチパズル「もちもちマッチ」を開発するインディーモバイルゲームスタジオです。",
     "a11y.theme": "テーマ切り替え", "a11y.menu": "メニュー",
     "hero.badge": "新しいゲームを制作中です",
     "hero.title": '<span class="grad-text">SentiLab</span>がつくる<br />',
@@ -404,16 +467,17 @@ window.I18N = {
 const GAMES = [
   {
     id: "ground-breaker",
-    name: { ko: "GroundBreaker", en: "GroundBreaker", ja: "GroundBreaker" },
+    name: { ko: "Ground Breaker", en: "Ground Breaker", ja: "Ground Breaker" },
     tag: "Mining · Casual",
     desc: {
       ko: "단순하지만 깊이 있는 재미를 통해 최고의 광부가 되어보세요.",
       en: "Become the best miner through simple yet deeply engaging gameplay.",
       ja: "シンプルなのに奥深い楽しさで、最高の鉱夫を目指しましょう。"
     },
-    page: "./ground-breaker-game.html",  // 게임 페이지
-    privacy: "./ground-breaker.html",    // 개인정보처리방침
-    image: "",                           // 실제 이미지 경로 (비워두면 임시 이미지 표시)
+    page: "/ground-breaker-game",       // 게임 페이지 (.html 없는 주소)
+    privacy: "/ground-breaker",          // 개인정보처리방침
+    image: "/screenshot_kr_0.webp",      // 실제 이미지 경로 (비워두면 임시 이미지 표시)
+    imagePos: "center 40%",              // 카드에서 보일 이미지 위치
     colors: ["#7c5cff", "#22d3ee"],      // 임시 이미지 색상
     emoji: "⛏️"
   },
@@ -426,9 +490,10 @@ const GAMES = [
       en: "Match and pop soft, adorable blocks and chase your best record.",
       ja: "もちもちでかわいいブロックをそろえて弾けさせ、ベスト記録に挑戦しよう。"
     },
-    page: "./puffy-match-game.html",     // 게임 페이지
-    privacy: "./puffy_match.html",       // 개인정보처리방침
-    image: "",                           // 실제 이미지 경로 (비워두면 임시 이미지 표시)
+    page: "/puffy-match-game",          // 게임 페이지 (.html 없는 주소)
+    privacy: "/puffy_match",             // 개인정보처리방침
+    image: "/dessert_kr_1-fs8.png",      // 실제 이미지 경로 (비워두면 임시 이미지 표시)
+    imagePos: "center 12%",              // 카드에서 보일 이미지 위치
     colors: ["#ff6ec7", "#7c5cff"],      // 임시 이미지 색상
     emoji: "🍡"
   }
@@ -461,7 +526,7 @@ function render() {
   const shown = rendered ? " in" : "";  // 이미 등장 애니메이션이 끝난 뒤에는 바로 표시
   $("#gamesGrid").innerHTML = GAMES.map((g, i) => `
     <article class="card reveal${shown}" style="--d:${i * .1}s">
-      <div class="thumb"><span class="tag">${esc(g.tag)}</span>${g.image ? `<img src="${esc(g.image)}" alt="${esc(L(g.name))}" loading="lazy">` : placeholder(g)}</div>
+      <div class="thumb"><span class="tag">${esc(g.tag)}</span>${g.image ? `<img src="${esc(g.image)}" alt="${esc(L(g.name))}" loading="lazy" style="--pos:${esc(g.imagePos || "center")}">` : placeholder(g)}</div>
       <div class="card-body">
         <h3>${esc(L(g.name))}</h3><p>${esc(L(g.desc))}</p>
         <div class="card-actions">

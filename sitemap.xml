@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sentilab.dev/</loc></url>
-  <url><loc>https://sentilab.dev/puffy_match.html</loc></url>
-  <url><loc>https://sentilab.dev/ground-breaker.html</loc></url>
-  <url><loc>https://sentilab.dev/puffy-match-game.html</loc></url>
-  <url><loc>https://sentilab.dev/ground-breaker-game.html</loc></url>
+  <url><loc>https://sentilab.dev/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://sentilab.dev/?lang=en</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://sentilab.dev/?lang=ja</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://sentilab.dev/ground-breaker-game</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://sentilab.dev/ground-breaker-game?lang=en</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://sentilab.dev/ground-breaker-game?lang=ja</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://sentilab.dev/puffy-match-game</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://sentilab.dev/puffy-match-game?lang=en</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://sentilab.dev/puffy-match-game?lang=ja</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://sentilab.dev/ground-breaker</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://sentilab.dev/puffy_match</loc><lastmod>2026-12-10</lastmod></url>
 </urlset>
