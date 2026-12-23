@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <title>인피니트 크루저 (Infinite Cruiser) 이용약관 및 개인정보처리방침 | SentiLab</title>
+  <meta name="description" content="인피니트 크루저 : 방치형 우주선 키우기(Infinite Cruiser : Idle Space) 앱의 이용약관 및 개인정보처리방침입니다. 한국어 · English · 日本語로 제공됩니다." />
+  <link rel="canonical" href="https://sentilab.dev/infinite-cruiser" />
+  <style>
+    /* 레이아웃 기반 스타일 */
+    :root {
+      --bg-1: #071028;
+      --bg-2: #0f172a;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --card-bg: rgba(255,255,255,0.03);
+      --card-border: rgba(255,255,255,0.06);
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
+      color: #f1f5f9;
+      text-align: left; /* 전체 텍스트는 좌측 정렬 */
+      -webkit-font-smoothing: antialiased;
+    }
+    /* 컨테이너를 그리드로 전환: 사이드바 + 메인 */
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+    h1 {
+      font-size: 36px;
+      margin: 0 0 18px 0;
+      text-align: center;
+      grid-column: 1 / -1; /* 제목은 전체 너비에 걸치도록 */
+      color: #e6eef8;
+      letter-spacing: -0.5px;
+    }
+    p { line-height: 1.65; margin-bottom: 16px; color: #dbe7f5; }
+    h2 {
+      font-weight: 600;
+      color: var(--accent);
+      margin: 0 0 12px 0;
+      font-size: 20px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h3, h4 { color: #e6eef8; margin-top: 14px; margin-bottom: 8px; }
+
+    /* 사이드바 */
+    .sidebar {
+      position: sticky;
+      top: 24px;
+      align-self: start;
+      padding: 16px;
+      border-radius: 10px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border: 1px solid rgba(255,255,255,0.03);
+      box-shadow: 0 6px 18px rgba(2,6,23,0.6);
+      font-size: 15px;
+      color: var(--muted);
+    }
+    .lang-list { list-style: none; padding: 0; margin: 0 0 12px 0; }
+    .lang-list li { margin: 8px 0; }
+    .lang-list a {
+      color: var(--accent);
+      text-decoration: none;
+      padding: 8px 10px;
+      display: inline-block;
+      border-radius: 6px;
+    }
+    .lang-list a:hover { background: rgba(56,189,248,0.06); color: #bff1ff; }
+
+    /* 메인 콘텐츠와 카드 스타일 */
+    .main { min-width: 0; }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 20px rgba(2,6,23,0.5);
+    }
+    ul { margin-left: 20px; }
+    li { margin-bottom: 8px; }
+
+    .card a, .sidebar a { color: var(--accent); overflow-wrap: anywhere; }
+
+    /* Footer */
+    .footer {
+      grid-column: 1 / -1;
+      margin-top: 18px;
+      font-size: 14px;
+      color: #93a4bf;
+      text-align: center;
+    }
+    .footer a { color: var(--accent); text-decoration: none; margin: 0 8px; }
+
+    /* 반응형: 모바일에서는 한 컬럼 */
+    @media (max-width: 880px) {
+      .container {
+        grid-template-columns: 1fr;
+        padding: 18px;
+      }
+      .sidebar { position: relative; top: 0; margin-bottom: 12px; }
+      h1 { font-size: 28px; margin-bottom: 12px; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>Infinite Cruiser : Idle Space - Terms of Service &amp; Privacy Policy</h1>
+  <!-- 사이드바: 언어 네비게이션 -->
+  <aside class="sidebar" aria-label="언어 네비게이션">
+    <nav>
+      <ul class="lang-list">
+        <li><a href="#ko">🇰🇷 한국어</a></li>
+        <li><a href="#en">🇺🇸 English</a></li>
+        <li><a href="#jp">🇯🇵 日本語</a></li>
+      </ul>
+    </nav>
+    <div style="margin-top:12px; font-size:13px;">
+      <div>문의: <a href="mailto:support@sentilab.dev">support@sentilab.dev</a></div>
+      <div style="margin-top:8px; color:var(--muted);">Effective: 2026.12.23</div>
+    </div>
+  </aside>
+  <!-- 메인 콘텐츠 -->
+  <main class="main">
+    <p>This page provides the Terms of Service and Privacy Policy for <strong>Infinite Cruiser : Idle Space</strong> in Korean, English, and Japanese.</p>
+
+    <hr />
+
+    <section class="card" id="ko">
+      <h2>🇰🇷 한국어</h2>
+
+      <h3>이용약관</h3>
+      <p>본 이용약관은 <strong>인피니트 크루저 : 방치형 우주선 키우기</strong>(이하 "서비스")의 이용과 관련하여 서비스 제공자 <strong>센치랩(SentiLAB)</strong>(이하 "개발자")와 이용자 간의 권리, 의무 및 책임사항을 규정합니다.</p>
+
+      <h4>1. 서비스 내용</h4>
+      <p>본 서비스는 모바일 기기에서 플레이 가능한 게임을 제공합니다.</p>
+
+      <h4>2. 계정 및 데이터</h4>
+      <ul>
+        <li>이용자는 로그인 없이 게스트 상태로 서비스를 이용할 수 있으며, 이 경우 게임 데이터는 이용자의 기기에만 저장됩니다.</li>
+        <li>이용자가 Google 로그인을 선택한 경우, 게임 데이터는 서버에 저장되어 기기 변경 시 복원될 수 있습니다.</li>
+        <li>로그인하지 않은 상태에서 앱 삭제 또는 기기 변경 시 데이터는 복구되지 않을 수 있습니다.</li>
+      </ul>
+
+      <h4>3. 데이터 보관</h4>
+      <ul>
+        <li>로그인한 이용자의 게임 데이터는 Supabase 서비스를 통해 저장됩니다.</li>
+        <li>개발자는 서비스 운영에 필요한 범위 내에서만 데이터를 사용합니다.</li>
+      </ul>
+
+      <h4>4. 랭킹</h4>
+      <ul>
+        <li>랭킹은 Google 로그인 후 닉네임을 정한 이용자만 참여할 수 있습니다.</li>
+        <li>비정상적인 방법으로 기록을 조작한 것으로 판단되는 경우, 해당 기록을 랭킹에서 제외할 수 있습니다.</li>
+      </ul>
+
+      <h4>5. 광고</h4>
+      <p>서비스에는 이용자가 선택하여 시청하는 보상형 광고가 포함될 수 있습니다. 광고를 끝까지 시청하지 않으면 보상이 지급되지 않을 수 있습니다.</p>
+
+      <h4>6. 유료 상품 및 결제</h4>
+      <ul>
+        <li>서비스는 무료로 이용할 수 있으며, 일부 상품은 인앱 결제로 구매할 수 있습니다.</li>
+        <li><strong>영구 상품</strong>: 함선, 무기, 꾸미기 소품, 광고 제거 영구 이용권 등 한 번 구매하면 서비스가 제공되는 동안 계속 이용할 수 있는 상품</li>
+        <li><strong>기간제 상품</strong>: 광고 제거 기간 이용권 등 상품에 표시된 기간 동안만 이용할 수 있는 상품. 자동으로 갱신되거나 추가 결제되지 않습니다.</li>
+        <li>상품의 가격과 내용은 구매 화면에 표시되며, 결제는 Google Play를 통해 처리됩니다.</li>
+        <li>광고 제거 이용권은 광고를 시청하지 않고 광고 보상을 받을 수 있는 상품입니다.</li>
+        <li>유료 상품은 서비스 안에서만 사용할 수 있으며, 현금으로 바꾸거나 타인에게 양도할 수 없습니다.</li>
+        <li>게스트 상태에서 구매한 상품은 앱 삭제 또는 기기 변경 시 일부 복원되지 않을 수 있으므로, 구매 전 로그인을 권장합니다.</li>
+      </ul>
+
+      <h4>7. 청약철회 및 환불</h4>
+      <ul>
+        <li>이용자는 관련 법령에 따라 구매일로부터 7일 이내에 청약을 철회할 수 있습니다. 단, 이미 사용했거나 이용을 시작한 상품 등 관련 법령에서 정한 경우에는 철회가 제한될 수 있습니다.</li>
+        <li>상품이 지급되지 않았거나 표시된 내용과 다른 경우, 관련 법령에 따라 환불 등을 요청할 수 있습니다.</li>
+        <li>환불은 Google Play의 환불 절차를 통해 신청하거나, 이메일(<a href="mailto:support@sentilab.dev">support@sentilab.dev</a>)로 문의할 수 있습니다. 이메일 문의 시 Google Play 주문번호와 구매 상품명을 함께 보내 주시면 확인이 빨라집니다.</li>
+        <li>환불이 완료된 상품은 회수되거나 이용이 제한될 수 있습니다.</li>
+      </ul>
+
+      <h4>8. 미성년자의 결제</h4>
+      <p>미성년자가 유료 상품을 구매하려면 법정대리인의 동의가 필요합니다. 동의 없이 이루어진 결제는 미성년자 본인 또는 법정대리인이 관련 법령에 따라 취소할 수 있습니다.</p>
+
+      <h4>9. 서비스 변경 및 중단</h4>
+      <p>개발자는 서비스 개선 또는 운영상의 이유로 서비스의 일부 또는 전부를 변경하거나 중단할 수 있습니다. 서비스를 종료하는 경우 유료 상품 이용자를 위해 앱 또는 홈페이지를 통해 미리 안내합니다.</p>
+
+      <h4>10. 책임 제한</h4>
+      <p>개발자는 불가항력으로 인한 서비스 중단 또는 데이터 손실에 대해 책임을 지지 않습니다.</p>
+
+      <h4>11. 문의</h4>
+      <p>📧 <a href="mailto:support@sentilab.dev">support@sentilab.dev</a></p>
+      <p>본 약관은 <strong>2026.12.23</strong>부터 적용됩니다.</p>
+
+      <h3>개인정보처리방침</h3>
+
+      <h4>1. 수집하는 개인정보</h4>
+      <p>본 서비스는 아래 정보를 수집할 수 있습니다.</p>
+      <p><strong>Google 로그인 시</strong></p>
+      <ul>
+        <li>계정 식별자 (Supabase user ID)</li>
+        <li>로그인 정보 (Google OAuth 식별 정보, 이름 등 Google 계정의 기본 프로필 정보)</li>
+        <li><strong>Google 계정의 이메일 주소</strong></li>
+        <li>게임 진행 데이터 (항해 거리, 재화, 연구, 보유 상품, 설정, 출석 기록 및 시간대 등)</li>
+        <li>앱이 무작위로 생성한 기기 구분값 (저장 데이터 충돌 확인용)</li>
+      </ul>
+      <p><strong>랭킹 참여 시</strong></p>
+      <ul>
+        <li>닉네임, 국가 코드 (접속 국가 또는 기기의 지역 설정 기준), 항해 거리, 운석 파괴 수, 함장 꾸미기 정보</li>
+      </ul>
+      <p><strong>모든 이용자</strong></p>
+      <ul>
+        <li>광고 제공 과정에서 Google AdMob이 수집하는 정보 (광고 ID, IP 주소, 기기 정보, 광고 상호작용 정보 등)</li>
+        <li>서버 시각 및 앱 버전 확인 등 서버 접속 과정에서 자동으로 생성되는 접속 기록 (IP 주소, 접속 일시 등)</li>
+      </ul>
+      <p><strong>유료 상품 구매 시</strong></p>
+      <ul>
+        <li>구매 상품, 주문번호, 구매 일시, 구매 확인 정보(구매 토큰), 결제·환불 상태</li>
+        <li>카드 번호 등 결제 수단 정보는 Google Play가 처리하며 개발자는 수집하지 않습니다.</li>
+      </ul>
+      <p><strong>이메일 문의 시</strong></p>
+      <ul>
+        <li>이메일 주소, 문의 내용 및 이용자가 함께 보낸 정보 (주문번호 등)</li>
+      </ul>
+      <p>※ 이메일 주소는 사용자가 직접 입력하지 않으며, 로그인 과정에서 Google OAuth 제공자로부터 전달될 수 있습니다.</p>
+
+      <h4>2. 개인정보의 이용 목적</h4>
+      <ul>
+        <li>로그인 및 계정 식별</li>
+        <li>게임 데이터 저장 및 복원</li>
+        <li>출석 보상 및 랭킹 제공, 부정 이용 방지</li>
+        <li>광고 제공</li>
+        <li>유료 상품 지급 및 복원, 결제 확인, 환불 처리</li>
+        <li>문의 응대</li>
+        <li>서비스 안정성 개선</li>
+      </ul>
+
+      <h4>3. 다른 이용자에게 공개되는 정보</h4>
+      <p>랭킹에 참여하면 닉네임, 국가, 기록(항해 거리·운석 파괴 수), 함장 꾸미기 정보가 랭킹을 보는 다른 이용자에게 표시됩니다. 이메일 주소와 계정 식별자는 공개되지 않습니다.</p>
+
+      <h4>4. 제3자 제공</h4>
+      <p>본 서비스는 아래 외부 서비스를 이용하며, 이 과정에서 정보가 이용자의 거주 국가 외 지역의 서버에서 처리될 수 있습니다.</p>
+      <ul>
+        <li><strong>Supabase</strong> (백엔드 및 인증)</li>
+        <li><strong>Google OAuth</strong> (로그인 기능)</li>
+        <li><strong>Google AdMob</strong> (광고 제공)</li>
+        <li><strong>Google Play</strong> (인앱 결제)</li>
+      </ul>
+      <p>광고 ID는 기기의 설정에서 재설정하거나 삭제할 수 있습니다. Google의 광고 정보 이용 방식은 <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">https://policies.google.com/technologies/ads</a> 에서 확인할 수 있습니다.</p>
+
+      <h4>5. 개인정보 보관 및 이용 기간</h4>
+      <p>개인정보는 이용자가 서비스를 이용하는 동안 보관되며, 삭제 요청 시 합리적인 기간 내에 삭제됩니다. 단, 전자상거래 등에서의 소비자보호에 관한 법률 등 관련 법령에 따라 보관이 필요한 아래 정보는 해당 기간 동안 보관한 뒤 삭제합니다.</p>
+      <ul>
+        <li>계약 또는 청약철회 등에 관한 기록: 5년</li>
+        <li>대금 결제 및 재화 등의 공급에 관한 기록: 5년</li>
+        <li>소비자의 불만 또는 분쟁 처리에 관한 기록: 3년</li>
+      </ul>
+
+      <h4>6. 계정 및 개인정보 삭제 요청</h4>
+      <ul>
+        <li>이용자는 앱을 사용하지 않고도 이메일(<a href="mailto:support@sentilab.dev">support@sentilab.dev</a>)을 통해 계정 및 개인정보 삭제를 요청할 수 있습니다.</li>
+        <li>로그인에 사용한 Google 계정의 이메일로 게임 이름(인피니트 크루저)과 삭제 요청 내용을 보내 주세요. 본인 확인을 위해 추가 정보를 요청할 수 있습니다.</li>
+        <li>삭제 대상: 계정 정보, 서버에 저장된 게임 데이터, 출석 기록, 닉네임 및 랭킹 기록</li>
+        <li>삭제한 데이터는 복구할 수 없으며, <strong>유료 상품의 이용 기록도 함께 삭제되어 구매한 상품을 다시 이용하지 못할 수 있습니다.</strong> 환불이 필요한 경우 삭제 요청 전에 먼저 문의해 주세요.</li>
+        <li>기기에만 저장된 게스트 데이터는 앱을 삭제하면 함께 삭제됩니다.</li>
+      </ul>
+
+      <h4>7. 문의</h4>
+      <p>📧 <a href="mailto:support@sentilab.dev">support@sentilab.dev</a></p>
+      <p>시행일: <strong>2026.12.23</strong></p>
+    </section>
+
+    <section class="card" id="en">
+      <h2>🇺🇸 English</h2>
+
+      <h3>Terms of Service</h3>
+      <p>These Terms govern the use of <strong>Infinite Cruiser : Idle Space</strong> (the "Service"), provided by <strong>SentiLAB</strong> (the "Developer").</p>
+
+      <h4>1. Service Description</h4>
+      <p>The Service provides a mobile game experience.</p>
+
+      <h4>2. Account and Data</h4>
+      <ul>
+        <li>Users may play as a guest without logging in. In this case, game data is stored only on the user's device.</li>
+        <li>If users sign in with Google, game data may be stored on a server and restored when changing devices.</li>
+        <li>Guest data may be lost if the app is deleted or the device is changed.</li>
+      </ul>
+
+      <h4>3. Data Storage</h4>
+      <ul>
+        <li>Game data of signed-in users is stored using Supabase services.</li>
+        <li>Data is used only for service operation.</li>
+        <li>Users can request account and personal information deletion by emailing <a href="mailto:support@sentilab.dev">support@sentilab.dev</a> without using the app. Upon request, relevant data will be deleted within a reasonable period of time.</li>
+      </ul>
+
+      <h4>4. Rankings</h4>
+      <ul>
+        <li>Only users who have signed in with Google and chosen a nickname can take part in the rankings.</li>
+        <li>Records believed to have been manipulated by abnormal means may be excluded from the rankings.</li>
+      </ul>
+
+      <h4>5. Ads</h4>
+      <p>The Service may include rewarded ads that users choose to watch. Rewards may not be granted if an ad is not watched to the end.</p>
+
+      <h4>6. Paid Items and Payment</h4>
+      <ul>
+        <li>The Service is free to play, and some items can be bought through in-app purchases.</li>
+        <li><strong>Permanent items</strong>: items such as ships, weapons, cosmetic accessories and the permanent ad-removal pass, which can be used for as long as the Service is provided after a single purchase.</li>
+        <li><strong>Time-limited items</strong>: items such as time-limited ad-removal passes, which can be used only for the period shown. They do not renew or charge automatically.</li>
+        <li>Prices and details are shown on the purchase screen, and payments are processed through Google Play.</li>
+        <li>Ad-removal passes let users receive ad rewards without watching ads.</li>
+        <li>Paid items can be used only within the Service and cannot be exchanged for cash or transferred to others.</li>
+        <li>Some items purchased as a guest may not be restored if the app is deleted or the device is changed. We recommend signing in before making a purchase.</li>
+      </ul>
+
+      <h4>7. Cancellation and Refunds</h4>
+      <ul>
+        <li>Users may cancel a purchase within 7 days of the purchase date in accordance with applicable law. Cancellation may be restricted where the law provides, such as for items that have already been used or whose use has begun.</li>
+        <li>If an item is not delivered or differs from its description, users may request a refund or other remedy under applicable law.</li>
+        <li>Refunds can be requested through the Google Play refund process or by emailing <a href="mailto:support@sentilab.dev">support@sentilab.dev</a>. Including the Google Play order number and item name helps us check your request faster.</li>
+        <li>Refunded items may be withdrawn or restricted.</li>
+        <li>Nothing in these Terms limits rights granted to users by the laws of their country of residence.</li>
+      </ul>
+
+      <h4>8. Purchases by Minors</h4>
+      <p>Minors need the consent of a parent or legal guardian to buy paid items. A purchase made without such consent may be cancelled by the minor or their legal guardian in accordance with applicable law.</p>
+
+      <h4>9. Service Changes</h4>
+      <p>The Service may be modified or discontinued, in whole or in part, for improvement or operational reasons. If the Service is to be terminated, we will give advance notice in the app or on our website for users of paid items.</p>
+
+      <h4>10. Limitation of Liability</h4>
+      <p>The Developer is not liable for service interruption or data loss caused by factors beyond reasonable control.</p>
+
+      <h4>11. Contact</h4>
+      <p>📧 <a href="mailto:support@sentilab.dev">support@sentilab.dev</a></p>
+      <p>Effective date: <strong>2026.12.23</strong></p>
+
+      <h3>Privacy Policy</h3>
+
+      <h4>1. Information Collected</h4>
+      <p>The Service may collect the following information:</p>
+      <p><strong>When signing in with Google</strong></p>
+      <ul>
+        <li>Account identifier (Supabase user ID)</li>
+        <li>Login information (Google OAuth identifiers and basic Google profile information such as name)</li>
+        <li><strong>Email address of the Google account</strong></li>
+        <li>Game progress data (voyage distance, in-game currency, research, owned items, settings, attendance records and time zone, etc.)</li>
+        <li>A device identifier randomly generated by the app (used to detect save data conflicts)</li>
+      </ul>
+      <p><strong>When taking part in the rankings</strong></p>
+      <ul>
+        <li>Nickname, country code (based on the connecting country or the device's region setting), voyage distance, number of asteroids destroyed, and captain appearance</li>
+      </ul>
+      <p><strong>All users</strong></p>
+      <ul>
+        <li>Information collected by Google AdMob to serve ads (advertising ID, IP address, device information, ad interactions, etc.)</li>
+        <li>Access logs generated automatically when the app contacts the server, for example to check the server time or app version (IP address, access time, etc.)</li>
+      </ul>
+      <p><strong>When buying paid items</strong></p>
+      <ul>
+        <li>Purchased item, order number, purchase time, purchase confirmation data (purchase token), and payment or refund status</li>
+        <li>Payment method details such as card numbers are processed by Google Play and are not collected by the Developer.</li>
+      </ul>
+      <p><strong>When contacting us by email</strong></p>
+      <ul>
+        <li>Email address, the content of the inquiry, and any information the user provides (such as an order number)</li>
+      </ul>
+      <p>The email address is not entered directly by the user and may be provided by Google as part of the authentication process.</p>
+
+      <h4>2. Purpose of Use</h4>
+      <ul>
+        <li>Account authentication and identification</li>
+        <li>Saving and restoring game data</li>
+        <li>Providing attendance rewards and rankings, and preventing abuse</li>
+        <li>Serving ads</li>
+        <li>Delivering and restoring paid items, verifying payments and handling refunds</li>
+        <li>Responding to inquiries</li>
+        <li>Service improvement</li>
+      </ul>
+
+      <h4>3. Information Visible to Other Users</h4>
+      <p>If you take part in the rankings, your nickname, country, records (voyage distance and asteroids destroyed) and captain appearance are shown to other users viewing the rankings. Your email address and account identifier are not made public.</p>
+
+      <h4>4. Third-Party Services</h4>
+      <p>The Service uses the following external services. Information may be processed on servers located outside your country of residence.</p>
+      <ul>
+        <li><strong>Supabase</strong> (backend and authentication)</li>
+        <li><strong>Google OAuth</strong> (login service)</li>
+        <li><strong>Google AdMob</strong> (advertising)</li>
+        <li><strong>Google Play</strong> (in-app purchases)</li>
+      </ul>
+      <p>You can reset or delete your advertising ID in your device settings. To learn how Google uses information in advertising, visit <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">https://policies.google.com/technologies/ads</a>.</p>
+
+      <h4>5. Data Retention</h4>
+      <p>Data is retained while the user uses the Service and is deleted within a reasonable timeframe upon request. However, the following records are kept for the periods required by applicable law, including the Korean Act on Consumer Protection in Electronic Commerce, and then deleted.</p>
+      <ul>
+        <li>Records of contracts and cancellations: 5 years</li>
+        <li>Records of payments and the supply of goods: 5 years</li>
+        <li>Records of consumer complaints and disputes: 3 years</li>
+      </ul>
+
+      <h4>6. Requesting Account and Data Deletion</h4>
+      <ul>
+        <li>Users may request account and personal data deletion by emailing <a href="mailto:support@sentilab.dev">support@sentilab.dev</a> without using the app.</li>
+        <li>Please write from the email address of the Google account you signed in with, and include the game name (Infinite Cruiser) and your deletion request. We may ask for additional information to verify your identity.</li>
+        <li>Data to be deleted: account information, game data stored on the server, attendance records, nickname and ranking records</li>
+        <li>Deleted data cannot be recovered. <strong>Records of paid items are deleted as well, so you may no longer be able to use items you purchased.</strong> If you need a refund, please contact us before requesting deletion.</li>
+        <li>Guest data stored only on the device is deleted when the app is uninstalled.</li>
+      </ul>
+
+      <h4>7. Contact</h4>
+      <p>📧 <a href="mailto:support@sentilab.dev">support@sentilab.dev</a></p>
+      <p>Effective date: <strong>2026.12.23</strong></p>
+    </section>
+
+    <section class="card" id="jp">
+      <h2>🇯🇵 日本語</h2>
+
+      <h3>利用規約</h3>
+      <p>本規約は、<strong>インフィニット・クルーザー：放置型 宇宙船育成（Infinite Cruiser : Idle Space）</strong>（以下「本サービス」）の利用条件を定めるものです。提供者は <strong>SentiLAB</strong>（以下「開発者」）です。</p>
+
+      <h4>1. サービス内容</h4>
+      <p>本サービスはモバイル向けゲームを提供します。</p>
+
+      <h4>2. アカウントおよびデータ</h4>
+      <ul>
+        <li>ユーザーはログインせずにゲストとして利用できます。この場合、ゲームデータはユーザーの端末にのみ保存されます。</li>
+        <li>Googleログインを行った場合、データはサーバーに保存され、機種変更時に復元される場合があります。</li>
+        <li>ログインしていない状態でアプリの削除や機種変更を行うと、データを復元できない場合があります。</li>
+      </ul>
+
+      <h4>3. データの保存</h4>
+      <ul>
+        <li>ログインしたユーザーのデータは Supabase を使用して保存されます。</li>
+        <li>データはサービス運営の目的にのみ使用されます。</li>
+      </ul>
+
+      <h4>4. ランキング</h4>
+      <ul>
+        <li>ランキングには、Googleログイン後にニックネームを決めたユーザーのみ参加できます。</li>
+        <li>不正な方法で記録を操作したと判断される場合、該当の記録をランキングから除外することがあります。</li>
+      </ul>
+
+      <h4>5. 広告</h4>
+      <p>本サービスには、ユーザーが選択して視聴するリワード広告が含まれる場合があります。広告を最後まで視聴しない場合、報酬が付与されないことがあります。</p>
+
+      <h4>6. 有料アイテムおよび決済</h4>
+      <ul>
+        <li>本サービスは無料で利用でき、一部のアイテムはアプリ内課金で購入できます。</li>
+        <li><strong>永続アイテム</strong>：宇宙船、武器、装飾アイテム、広告除去の永久パスなど、一度購入すると本サービスの提供期間中、継続して利用できるアイテム</li>
+        <li><strong>期間制アイテム</strong>：広告除去の期間パスなど、商品に表示された期間のみ利用できるアイテム。自動更新や追加課金はありません。</li>
+        <li>価格と内容は購入画面に表示され、決済は Google Play を通じて処理されます。</li>
+        <li>広告除去パスは、広告を視聴せずに広告報酬を受け取れるアイテムです。</li>
+        <li>有料アイテムは本サービス内でのみ使用でき、換金や他人への譲渡はできません。</li>
+        <li>ゲスト状態で購入したアイテムは、アプリの削除や機種変更の際に一部復元できない場合があります。購入前のログインをおすすめします。</li>
+      </ul>
+
+      <h4>7. 購入の取消しおよび返金</h4>
+      <ul>
+        <li>ユーザーは、関連法令に従い、購入日から7日以内に購入を取り消すことができます。ただし、すでに使用した、または利用を開始したアイテムなど、関連法令で定められた場合には制限されることがあります。</li>
+        <li>アイテムが付与されない場合や表示内容と異なる場合は、関連法令に従い返金などを求めることができます。</li>
+        <li>返金は Google Play の返金手続きから申請するか、メール（<a href="mailto:support@sentilab.dev">support@sentilab.dev</a>）でお問い合わせください。Google Play の注文番号と購入した商品名を添えていただくと、確認がスムーズです。</li>
+        <li>返金が完了したアイテムは、回収または利用制限の対象となる場合があります。</li>
+        <li>本規約は、お住まいの国の法令によりユーザーに認められる権利を制限するものではありません。</li>
+      </ul>
+
+      <h4>8. 未成年者の決済</h4>
+      <p>未成年者が有料アイテムを購入するには、法定代理人の同意が必要です。同意なく行われた決済は、未成年者本人または法定代理人が関連法令に従って取り消すことができます。</p>
+
+      <h4>9. サービスの変更</h4>
+      <p>開発者は、サービスの改善または運営上の理由により、本サービスの全部または一部を変更または終了することがあります。サービスを終了する場合は、有料アイテムの利用者のために、アプリまたはホームページで事前にお知らせします。</p>
+
+      <h4>10. 免責事項</h4>
+      <p>不可抗力によるサービスの中断またはデータ損失について、開発者は責任を負いません。</p>
+
+      <h4>11. お問い合わせ</h4>
+      <p>📧 <a href="mailto:support@sentilab.dev">support@sentilab.dev</a></p>
+      <p>施行日: <strong>2026.12.23</strong></p>
+
+      <h3>プライバシーポリシー</h3>
+
+      <h4>1. 収集する情報</h4>
+      <p>本サービスは以下の情報を収集する場合があります。</p>
+      <p><strong>Googleログイン時</strong></p>
+      <ul>
+        <li>アカウント識別子（Supabase user ID）</li>
+        <li>ログイン情報（Google OAuth の識別情報、名前など Google アカウントの基本プロフィール情報）</li>
+        <li><strong>Google アカウントのメールアドレス</strong></li>
+        <li>ゲーム進行データ（航海距離、ゲーム内通貨、研究、保有アイテム、設定、出席記録およびタイムゾーンなど）</li>
+        <li>アプリがランダムに生成した端末識別値（セーブデータの競合確認用）</li>
+      </ul>
+      <p><strong>ランキング参加時</strong></p>
+      <ul>
+        <li>ニックネーム、国コード（接続元の国または端末の地域設定に基づく）、航海距離、隕石破壊数、船長の装飾情報</li>
+      </ul>
+      <p><strong>すべてのユーザー</strong></p>
+      <ul>
+        <li>広告配信の過程で Google AdMob が収集する情報（広告 ID、IP アドレス、端末情報、広告の操作情報など）</li>
+        <li>サーバー時刻やアプリのバージョン確認など、サーバー接続時に自動的に生成されるアクセス記録（IP アドレス、接続日時など）</li>
+      </ul>
+      <p><strong>有料アイテム購入時</strong></p>
+      <ul>
+        <li>購入商品、注文番号、購入日時、購入確認情報（購入トークン）、決済・返金の状態</li>
+        <li>カード番号などの決済手段の情報は Google Play が処理し、開発者は収集しません。</li>
+      </ul>
+      <p><strong>メールでのお問い合わせ時</strong></p>
+      <ul>
+        <li>メールアドレス、お問い合わせ内容、およびユーザーが提供した情報（注文番号など）</li>
+      </ul>
+      <p>メールアドレスは、認証のために Google から提供されるものであり、ユーザーが直接入力するものではありません。</p>
+
+      <h4>2. 利用目的</h4>
+      <ul>
+        <li>ログインおよびアカウント識別</li>
+        <li>データ保存および復元</li>
+        <li>出席報酬およびランキングの提供、不正利用の防止</li>
+        <li>広告の配信</li>
+        <li>有料アイテムの付与および復元、決済の確認、返金対応</li>
+        <li>お問い合わせへの対応</li>
+        <li>サービス改善</li>
+      </ul>
+
+      <h4>3. 他のユーザーに公開される情報</h4>
+      <p>ランキングに参加すると、ニックネーム、国、記録（航海距離・隕石破壊数）、船長の装飾情報が、ランキングを閲覧する他のユーザーに表示されます。メールアドレスとアカウント識別子は公開されません。</p>
+
+      <h4>4. 第三者サービス</h4>
+      <p>本サービスは以下の外部サービスを利用しており、情報がお住まいの国以外のサーバーで処理される場合があります。</p>
+      <ul>
+        <li><strong>Supabase</strong>（バックエンドおよび認証）</li>
+        <li><strong>Google OAuth</strong>（ログイン機能）</li>
+        <li><strong>Google AdMob</strong>（広告配信）</li>
+        <li><strong>Google Play</strong>（アプリ内課金）</li>
+      </ul>
+      <p>広告 ID は端末の設定からリセットまたは削除できます。Google による広告での情報の利用方法は <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">https://policies.google.com/technologies/ads</a> でご確認いただけます。</p>
+
+      <h4>5. 保管期間</h4>
+      <p>個人情報はユーザーが本サービスを利用している間保管され、削除のご依頼があった場合は合理的な期間内に削除されます。ただし、韓国の電子商取引等における消費者保護に関する法律など、関連法令により保管が必要な以下の情報は、該当期間保管した後に削除します。</p>
+      <ul>
+        <li>契約または購入の取消し等に関する記録：5年</li>
+        <li>代金の決済および財貨等の供給に関する記録：5年</li>
+        <li>消費者の苦情または紛争処理に関する記録：3年</li>
+      </ul>
+
+      <h4>6. アカウントおよび個人情報の削除依頼</h4>
+      <ul>
+        <li>ユーザーは、アプリを使用せずに電子メール（<a href="mailto:support@sentilab.dev">support@sentilab.dev</a>）を介してアカウントと個人情報の削除をリクエストできます。</li>
+        <li>ログインに使用した Google アカウントのメールアドレスから、ゲーム名（インフィニット・クルーザー）と削除依頼の内容をお送りください。本人確認のため、追加情報をお願いする場合があります。</li>
+        <li>削除対象：アカウント情報、サーバーに保存されたゲームデータ、出席記録、ニックネームおよびランキング記録</li>
+        <li>削除したデータは復元できません。<strong>有料アイテムの利用記録も削除されるため、購入したアイテムを再び利用できなくなる場合があります。</strong>返金が必要な場合は、削除を依頼する前にお問い合わせください。</li>
+        <li>端末にのみ保存されたゲストデータは、アプリを削除すると同時に削除されます。</li>
+      </ul>
+
+      <h4>7. お問い合わせ</h4>
+      <p>📧 <a href="mailto:support@sentilab.dev">support@sentilab.dev</a></p>
+      <p>施行日: <strong>2026.12.23</strong></p>
+    </section>
+  </main>
+  <div class="footer">
+    <p>
+      <a href="/">SentiLAB 홈페이지</a>
+    </p>
+    © 2026 SentiLAB. All Rights Reserved.
+  </div>
+</div>
+</body>
+</html>

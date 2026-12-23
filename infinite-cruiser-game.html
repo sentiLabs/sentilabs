@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <title>인피니트 크루저 : 방치형 우주선 키우기 (Infinite Cruiser) | SentiLab</title>
+  <meta name="description" content="인피니트 크루저(Infinite Cruiser : Idle Space)는 지구를 떠나 끝없이 항해하는 방치형 우주선 키우기 게임입니다. 운석을 부수고 별자리를 연구해 함선을 키우며, 인류의 실제 우주 탐사 기록을 넘어서 보세요." />
+  <link rel="canonical" href="https://sentilab.dev/infinite-cruiser-game" />
+  <link rel="alternate" hreflang="ko" href="https://sentilab.dev/infinite-cruiser-game" />
+  <link rel="alternate" hreflang="en" href="https://sentilab.dev/infinite-cruiser-game?lang=en" />
+  <link rel="alternate" hreflang="ja" href="https://sentilab.dev/infinite-cruiser-game?lang=ja" />
+  <link rel="alternate" hreflang="x-default" href="https://sentilab.dev/infinite-cruiser-game" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SentiLab" />
+  <meta property="og:title" content="인피니트 크루저 : 방치형 우주선 키우기 (Infinite Cruiser) | SentiLab" />
+  <meta property="og:description" content="인피니트 크루저(Infinite Cruiser : Idle Space)는 지구를 떠나 끝없이 항해하는 방치형 우주선 키우기 게임입니다. 운석을 부수고 별자리를 연구해 함선을 키우며, 인류의 실제 우주 탐사 기록을 넘어서 보세요." />
+  <meta property="og:url" content="https://sentilab.dev/infinite-cruiser-game" />
+  <meta property="og:image" content="https://sentilab.dev/og-infinite-cruiser.jpg" />
+  <meta property="og:image:width" content="600" />
+  <meta property="og:image:height" content="1066" />
+  <meta property="og:image:alt" content="인피니트 크루저 게임 화면" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="인피니트 크루저 : 방치형 우주선 키우기 (Infinite Cruiser) | SentiLab" />
+  <meta name="twitter:description" content="인피니트 크루저(Infinite Cruiser : Idle Space)는 지구를 떠나 끝없이 항해하는 방치형 우주선 키우기 게임입니다. 운석을 부수고 별자리를 연구해 함선을 키우며, 인류의 실제 우주 탐사 기록을 넘어서 보세요." />
+  <meta name="twitter:image" content="https://sentilab.dev/og-infinite-cruiser.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "Infinite Cruiser : Idle Space",
+        "alternateName": [
+          "인피니트 크루저",
+          "인피니트 크루저 : 방치형 우주선 키우기",
+          "インフィニット・クルーザー"
+        ],
+        "description": "인피니트 크루저(Infinite Cruiser : Idle Space)는 지구를 떠나 끝없이 항해하는 방치형 우주선 키우기 게임입니다. 운석을 부수고 별자리를 연구해 함선을 키우며, 인류의 실제 우주 탐사 기록을 넘어서 보세요.",
+        "url": "https://sentilab.dev/infinite-cruiser-game",
+        "operatingSystem": "Android",
+        "applicationCategory": "GameApplication",
+        "applicationSubCategory": "Idle",
+        "inLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "id",
+          "th",
+          "hi",
+          "pt",
+          "es"
+        ],
+        "image": [
+          "https://sentilab.dev/infinite_cruiser_kr_0.webp",
+          "https://sentilab.dev/infinite_cruiser_kr_1.webp",
+          "https://sentilab.dev/infinite_cruiser_kr_2.webp"
+        ],
+        "author": {
+          "@type": "Organization",
+          "@id": "https://sentilab.dev/#org",
+          "name": "SentiLab",
+          "url": "https://sentilab.dev/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://sentilab.dev/#org",
+          "name": "SentiLab",
+          "url": "https://sentilab.dev/"
+        }
+      }
+    ]
+  }
+  </script>
+  <meta name="theme-color" content="#0b0d17" />
+  <style>
+    :root {
+      --bg: #0b0d17; --bg-soft: #11142385;
+      --surface: rgba(255,255,255,.04); --surface-hover: rgba(255,255,255,.08); --border: rgba(255,255,255,.09);
+      --text: #eef1fb; --muted: #9aa3bd;
+      --accent: #7c5cff; --accent-2: #22d3ee; --accent-3: #ff6ec7;
+      --grad: linear-gradient(120deg, var(--accent), var(--accent-2));
+      --radius: 20px; --shadow: 0 20px 60px -20px rgba(0,0,0,.6);
+    }
+    :root[data-theme="light"] {
+      --bg: #f6f7fc; --bg-soft: #ffffff90;
+      --surface: rgba(20,24,50,.04); --surface-hover: rgba(20,24,50,.08); --border: rgba(20,24,50,.1);
+      --text: #12162b; --muted: #5b6382; --shadow: 0 20px 50px -25px rgba(30,40,90,.35);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", Roboto, sans-serif; line-height: 1.7; overflow-x: hidden; transition: background .4s, color .4s; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1040px, 100% - 40px); margin-inline: auto; }
+
+    .bg { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+    .blob { position: absolute; border-radius: 50%; filter: blur(90px); opacity: .42; animation: float 18s ease-in-out infinite; }
+    .b1 { width: 520px; height: 520px; background: var(--accent); top: -140px; left: -120px; }
+    .b2 { width: 440px; height: 440px; background: var(--accent-2); top: 35%; right: -160px; animation-delay: -6s; }
+    .b3 { width: 380px; height: 380px; background: var(--accent-3); bottom: -160px; left: 25%; animation-delay: -12s; opacity: .28; }
+    :root[data-theme="light"] .blob { opacity: .26; }
+    @keyframes float { 50% { transform: translate(40px,-50px) scale(1.12); } }
+    .grid-bg { position: absolute; inset: 0; background-image: linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px); background-size: 56px 56px; -webkit-mask-image: radial-gradient(ellipse at 50% 15%, #000 20%, transparent 70%); mask-image: radial-gradient(ellipse at 50% 15%, #000 20%, transparent 70%); opacity: .5; }
+    .progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: var(--grad); z-index: 100; }
+
+    header { position: fixed; inset: 0 0 auto 0; z-index: 50; padding: 14px 0; border-bottom: 1px solid transparent; transition: .3s; }
+    header.scrolled { background: var(--bg-soft); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-color: var(--border); }
+    nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: -.02em; font-size: 18px; }
+    .logo-mark { width: 32px; height: 32px; border-radius: 10px; background: var(--grad); display: grid; place-items: center; color: #fff; font-size: 16px; box-shadow: 0 6px 20px -4px var(--accent); }
+    .nav-r { display: flex; align-items: center; gap: 8px; }
+    .back { padding: 8px 16px; border-radius: 999px; color: var(--muted); font-size: 14px; font-weight: 500; transition: .2s; }
+    .back:hover { color: var(--text); background: var(--surface-hover); }
+    .icon-btn { width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; font-size: 16px; transition: .2s; }
+    .icon-btn:hover { background: var(--surface-hover); transform: rotate(20deg); }
+
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 28px; border-radius: 999px; font-weight: 600; font-size: 15px; border: 1px solid var(--border); cursor: pointer; transition: transform .2s, box-shadow .2s, background .2s; }
+    .btn.primary { background: var(--grad); color: #fff; border: 0; box-shadow: 0 10px 30px -10px var(--accent); }
+    .btn.primary:hover { transform: translateY(-3px); box-shadow: 0 16px 40px -8px var(--accent); }
+    .btn.soon { cursor: default; opacity: .85; }
+    .btn.ghost { background: var(--surface); }
+    .btn.ghost:hover { background: var(--surface-hover); transform: translateY(-3px); }
+
+    /* hero */
+    .hero { min-height: 100vh; display: grid; align-items: center; padding: 110px 0 70px; }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+    .badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border: 1px solid var(--border); background: var(--surface); border-radius: 999px; font-size: 13px; color: var(--muted); }
+    .badge i { width: 8px; height: 8px; border-radius: 50%; background: #34d399; animation: pulse 2s infinite; }
+    @keyframes pulse { 0% { box-shadow: 0 0 0 0 #34d39988; } 70% { box-shadow: 0 0 0 10px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
+    h1 { font-size: clamp(40px, 7vw, 72px); line-height: 1.08; letter-spacing: -.04em; margin: 20px 0 16px; font-weight: 800; }
+    .grad-text { background: linear-gradient(120deg, var(--accent), var(--accent-2), var(--accent-3)); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 6s linear infinite; }
+    @keyframes shine { to { background-position: 200% center; } }
+    .lead { font-size: clamp(16px, 2vw, 19px); color: var(--muted); max-width: 520px; margin: 0 0 30px; }
+    .cta { display: flex; gap: 12px; flex-wrap: wrap; }
+    .pills { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 28px; }
+    .pills span { font-size: 13px; padding: 5px 14px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); color: var(--muted); }
+
+    /* phone mockup (임시 이미지) */
+    .visual { position: relative; display: grid; place-items: center; perspective: 900px; }
+    .phone { position: relative; width: min(250px, 62vw); aspect-ratio: 9/15.6; border-radius: 36px; padding: 9px; background: linear-gradient(160deg, #2a2f4a, #11142b); box-shadow: var(--shadow), 0 0 0 1px var(--border); transition: transform .2s ease; }
+    .phone .screen { width: 100%; height: 100%; border-radius: 28px; overflow: hidden; }
+    .phone svg, .phone img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .phone.side { position: absolute; width: min(190px, 46vw); opacity: .9; z-index: -1; }
+    .phone.l { left: 0; transform: translateX(-30%) rotate(-9deg) translateY(30px); }
+    .phone.r { right: 0; transform: translateX(30%) rotate(9deg) translateY(30px); }
+    .phone.main { animation: bob 6s ease-in-out infinite; }
+    @keyframes bob { 50% { translate: 0 -14px; } }
+    .fc { position: absolute; padding: 10px 14px; border-radius: 14px; background: var(--bg-soft); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid var(--border); box-shadow: var(--shadow); font-size: 13px; font-weight: 600; animation: bob 5s ease-in-out infinite; }
+    .fc.a { top: 8%; right: -2%; } .fc.b { bottom: 12%; left: -2%; animation-delay: -2s; }
+
+    /* sections */
+    section { padding: 90px 0 10px; }
+    .eyebrow { color: var(--accent-2); font-weight: 700; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; }
+    h2.title { font-size: clamp(28px, 4vw, 42px); letter-spacing: -.03em; margin: 8px 0 14px; line-height: 1.2; }
+    .sub { color: var(--muted); max-width: 640px; margin: 0 0 36px; }
+    .intro { font-size: clamp(17px, 2.2vw, 21px); line-height: 1.8; max-width: 760px; }
+    .intro b { color: var(--accent-2); }
+
+    .quote { position: relative; padding: 36px 36px 36px 44px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); overflow: hidden; }
+    .quote::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--grad); }
+    .quote q { display: block; font-size: clamp(20px, 3vw, 28px); font-weight: 700; letter-spacing: -.02em; quotes: none; margin-bottom: 20px; }
+    .principles { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .principles span { padding: 8px 18px; border-radius: 999px; background: var(--grad); color: #fff; font-weight: 600; font-size: 14px; }
+    .quote p { margin: 0; color: var(--muted); }
+
+    .grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+    .tile { position: relative; padding: 26px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); transition: .25s; overflow: hidden; }
+    .tile::before { content: ""; position: absolute; inset: 0; background: radial-gradient(300px circle at var(--mx,50%) var(--my,0%), rgba(124,92,255,.16), transparent 60%); opacity: 0; transition: opacity .3s; pointer-events: none; }
+    .tile:hover { transform: translateY(-6px); border-color: rgba(124,92,255,.5); background: var(--surface-hover); }
+    .tile:hover::before { opacity: 1; }
+    .tile .ico { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; font-size: 22px; background: var(--grad); margin-bottom: 14px; box-shadow: 0 10px 24px -10px var(--accent); }
+    .tile h3 { margin: 0 0 4px; font-size: 18px; }
+    .tile p { margin: 0; color: var(--muted); font-size: 15px; }
+
+    .list { display: grid; gap: 12px; }
+    .list li { list-style: none; display: flex; align-items: center; gap: 14px; padding: 16px 20px; border-radius: 16px; background: var(--surface); border: 1px solid var(--border); transition: .25s; }
+    .list li:hover { transform: translateX(8px); border-color: rgba(124,92,255,.5); }
+    .list li::before { content: "✓"; flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--grad); color: #fff; font-size: 14px; font-weight: 700; }
+    ul.list { padding: 0; margin: 0; }
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    .roadmap { display: grid; gap: 14px; }
+    .road { display: flex; gap: 16px; padding: 20px 24px; border-radius: 16px; background: var(--surface); border: 1px dashed var(--border); }
+    .road em { font-style: normal; font-size: 26px; }
+    .road b { display: block; }
+    .road span { color: var(--muted); font-size: 14px; }
+    .note { color: var(--muted); margin-top: 18px; }
+
+    .cta-box { position: relative; overflow: hidden; text-align: center; padding: 64px 24px; border-radius: 32px; border: 1px solid var(--border); background: var(--surface); }
+    .cta-box::before { content: ""; position: absolute; inset: -40%; background: conic-gradient(from 0deg, transparent, rgba(124,92,255,.25), transparent 40%, rgba(34,211,238,.2), transparent 80%); animation: spin 14s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .cta-box > * { position: relative; }
+    .cta-box h2 { font-size: clamp(26px, 4vw, 38px); margin: 0 0 12px; letter-spacing: -.03em; }
+    .cta-box p { color: var(--muted); margin: 0 0 26px; }
+    .stars { font-size: 28px; letter-spacing: 6px; margin-bottom: 8px; }
+    .cta-box .cta { justify-content: center; }
+
+    footer { padding: 70px 0 40px; color: var(--muted); font-size: 14px; }
+    .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px; padding-top: 28px; border-top: 1px solid var(--border); }
+    .foot nav { display: flex; gap: 18px; }
+    .foot a:hover { color: var(--text); }
+
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity .8s ease, transform .8s ease; transition-delay: var(--d, 0s); }
+    .reveal.in { opacity: 1; transform: none; }
+
+    @media (max-width: 860px) {
+      .hero-grid, .two { grid-template-columns: 1fr; }
+      .visual { order: -1; margin-bottom: 20px; }
+      .phone.l { transform: translateX(-45%) rotate(-9deg) translateY(30px); }
+      .phone.r { transform: translateX(45%) rotate(9deg) translateY(30px); }
+    }
+    @media (max-width: 560px) { .nav-r { gap: 4px; } .nav-r .back[data-policy] { display: none; } .back { padding: 8px 10px; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: none; } }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="grid-bg"></div></div>
+
+  <header id="header">
+    <div class="wrap">
+      <nav>
+        <a href="/" class="logo"><span class="logo-mark">S</span>SentiLab</a>
+        <div class="nav-r">
+          <a class="back" href="/#games" data-i18n="nav.all">← 전체 게임</a>
+          <a class="back" href="/infinite-cruiser" data-policy data-i18n="nav.privacy">개인정보처리방침</a>
+          <div class="lang-switch"></div>
+          <button class="icon-btn" id="themeBtn" aria-label="테마 전환" data-i18n-attr="aria-label:a11y.theme">🌙</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="badge reveal"><i></i> <span data-i18n="hero.badge">Google Play 출시 준비 중</span></span>
+          <h1 class="reveal" style="--d:.1s" data-i18n="hero.title"><span class="grad-text">인피니트</span><br />크루저</h1>
+          <p class="lead reveal" style="--d:.2s" data-i18n="hero.lead">지구를 떠나 끝없이 나아가는 <b>방치형 우주선 키우기</b> 게임. 운석을 부수고, 별자리를 연구하고, 인류가 남긴 우주 탐사 기록을 하나씩 넘어서 보세요.</p>
+          <div class="cta reveal" style="--d:.3s">
+            <!-- 출시 후: 아래 span 을 a 태그로 바꾸고 https://play.google.com/store/apps/details?id=com.sentilab.infinitecruiser 로 연결, hero.badge·hero.dl 문구(ko/en/ja)도 변경 -->
+            <span class="btn primary soon" data-i18n="hero.dl">🚀 Google Play 출시 예정</span>
+            <a class="btn ghost" href="#about" data-i18n="hero.more">게임 소개 보기</a>
+          </div>
+          <div class="pills reveal" style="--d:.4s" data-i18n="hero.pills"><span>방치형</span><span>우주선 키우기</span><span>한손 컨트롤</span><span>글로벌 랭킹</span></div>
+        </div>
+
+        <div class="visual reveal" style="--d:.2s" id="tilt">
+          <div class="phone side l"><div class="screen" data-ph="1"></div></div>
+          <div class="phone side r"><div class="screen" data-ph="2"></div></div>
+          <div class="phone main"><div class="screen" data-ph="0"></div></div>
+          <div class="fc a" data-i18n="fc.a">🪐 토성 통과!</div>
+          <div class="fc b" data-i18n="fc.b">☄️ 운석 파괴</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="wrap">
+        <div class="reveal"><div class="eyebrow">About the Game</div>
+        <h2 class="title" data-i18n="about.title">인피니트 크루저는 어떤 게임인가요?</h2></div>
+        <p class="intro reveal" data-i18n="about.p1">작은 우주선 한 척이 지구를 떠나 앞으로 나아갑니다. 다가오는 운석을 부수면 크레딧이 쌓이고, 그 크레딧으로 <b>별자리를 하나씩 밝히며</b> 함선을 키웁니다. 처음에는 엄지로 직접 조준하지만, 연구가 쌓이면 <b>함선이 스스로 싸우며 항해</b>합니다.</p>
+        <p class="intro reveal" style="margin-top:14px" data-i18n="about.p2">국제우주정거장, 달, 토성, 보이저 1호, 그리고 은하 너머까지. “<b>다음 기록까지만 더…</b>” 하다 보면 어느새 태양계를 벗어나 있을 거예요.</p>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section id="why">
+      <div class="wrap">
+        <div class="reveal"><div class="eyebrow">Why</div>
+        <h2 class="title" data-i18n="why.title">왜 이 게임을 만들었을까?</h2></div>
+        <div class="quote reveal">
+          <p style="margin-bottom:18px" data-i18n="why.p1">우주를 다룬 게임은 많지만, 우주가 얼마나 넓고 고요한지를 느끼게 해 주는 게임은 드물다고 생각했습니다. 화면 가득한 버튼과 팝업 대신, 어둠과 별빛 사이를 묵묵히 나아가는 항해를 담고 싶었습니다.</p>
+          <q data-i18n="why.quote">“켜 두기만 해도 우주를 여행하는 기분이 드는 게임을 만들어보자.”</q>
+          <p data-i18n="why.p2">인피니트 크루저는 이렇게 만들어졌습니다.</p>
+          <div class="principles" data-i18n="why.principles"><span>화려함보다 고요함</span><span>숫자보다 여정</span><span>조급함보다 꾸준함</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features">
+      <div class="wrap">
+        <div class="reveal"><div class="eyebrow">Features</div>
+        <h2 class="title" data-i18n="feat.title">게임 특징</h2></div>
+        <div class="grid3">
+          <div class="tile reveal"><div class="ico">🎯</div><h3 data-i18n="feat.1.t">직접 조준에서 자동 항해로</h3><p data-i18n="feat.1.d">엄지 하나로 조준하고, 연구로 자동 사격을 해금하세요.</p></div>
+          <div class="tile reveal" style="--d:.06s"><div class="ico">🌙</div><h3 data-i18n="feat.2.t">앱을 꺼도 계속되는 항해</h3><p data-i18n="feat.2.d">쉬는 동안에도 최대 12시간까지 항해가 이어져요.</p></div>
+          <div class="tile reveal" style="--d:.12s"><div class="ico">🛰</div><h3 data-i18n="feat.3.t">실제 우주 탐사 기록</h3><p data-i18n="feat.3.d">아폴로 11호, 보이저 1호의 거리를 넘어서 보세요.</p></div>
+          <div class="tile reveal" style="--d:.18s"><div class="ico">🌌</div><h3 data-i18n="feat.4.t">지구에서 우주 끝까지</h3><p data-i18n="feat.4.d">지구권부터 관측 가능한 우주까지 16개 영역.</p></div>
+          <div class="tile reveal" style="--d:.24s"><div class="ico">✨</div><h3 data-i18n="feat.5.t">별자리 연구와 20종의 무기</h3><p data-i18n="feat.5.d">레이저부터 블랙홀 포까지, 나만의 함선을 꾸려요.</p></div>
+          <div class="tile reveal" style="--d:.3s"><div class="ico">🐱</div><h3 data-i18n="feat.6.t">함께하는 동물 함장</h3><p data-i18n="feat.6.d">고양이 미오와 강아지 보리가 함교를 지켜요.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECOMMEND + ROADMAP -->
+    <section id="more">
+      <div class="wrap two">
+        <div>
+          <div class="reveal"><div class="eyebrow">Recommended</div>
+          <h2 class="title" data-i18n="rec.title">이런 분들에게 추천해요</h2></div>
+          <ul class="list">
+            <li class="reveal" data-i18n="rec.1">틈틈이 켜서 성장하는 재미를 즐기는 분</li>
+            <li class="reveal" style="--d:.06s" data-i18n="rec.2">우주와 별, 탐사선 이야기를 좋아하는 분</li>
+            <li class="reveal" style="--d:.12s" data-i18n="rec.3">조용하고 차분한 분위기의 게임을 찾는 분</li>
+            <li class="reveal" style="--d:.18s" data-i18n="rec.4">인디 게임을 응원하고 싶은 분</li>
+          </ul>
+        </div>
+        <div>
+          <div class="reveal"><div class="eyebrow">Roadmap</div>
+          <h2 class="title" data-i18n="road.title">앞으로의 업데이트</h2></div>
+          <div class="roadmap">
+            <div class="road reveal"><em>🚀</em><div><b data-i18n="road.1.t">Google Play 정식 출시</b><span data-i18n="road.1.d">Android 버전을 먼저 선보일 예정이에요.</span></div></div>
+            <div class="road reveal" style="--d:.08s"><em>✨</em><div><b data-i18n="road.2.t">콘텐츠와 밸런스 개선</b><span data-i18n="road.2.d">더 긴 여정과 더 묵직한 손맛을 준비할게요.</span></div></div>
+          </div>
+          <p class="note reveal" data-i18n="road.note">출시가 끝이 아니라 시작이라고 생각합니다. 유저 피드백을 적극 반영해 계속 발전시켜 나가겠습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="download">
+      <div class="wrap">
+        <div class="cta-box reveal">
+          <div class="stars" aria-hidden="true">🚀</div>
+          <h2 data-i18n="cta.title">곧 출항합니다</h2>
+          <p data-i18n="cta.p">인피니트 크루저는 지금 출시를 준비하고 있습니다.<br />궁금한 점이나 바라는 점이 있다면 언제든 메일로 들려주세요.</p>
+          <div class="cta">
+            <a class="btn primary" href="mailto:support@sentilab.dev" data-i18n="cta.dl">✉️ 의견 보내기</a>
+            <a class="btn ghost" href="/infinite-cruiser" data-policy data-i18n="cta.privacy">🔒 이용약관 · 개인정보처리방침</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div>© 2026 SentiLab. All Rights Reserved.</div>
+      <nav><a href="/" data-i18n="foot.home">홈</a><a href="/infinite-cruiser" data-policy data-i18n="nav.privacy">개인정보처리방침</a><a href="#top" onclick="scrollTo({top:0});return false" data-i18n="foot.top">맨 위로 ↑</a></nav>
+    </div>
+  </footer>
+
+<script>
+/* ===== 번역 (한국어 기본 텍스트는 HTML 에 있습니다) ===== */
+window.I18N = {
+  ko: { "shot.alt": "인피니트 크루저 스크린샷", "shot.ph": "임시 스크린샷" },
+  en: {
+    "meta.title": "Infinite Cruiser : Idle Space - Idle Spaceship Game | SentiLab",
+    "meta.desc": "Infinite Cruiser : Idle Space is an idle spaceship game about an endless voyage from Earth. Shatter asteroids, research constellations, grow your ship and pass the real records of human space exploration.",
+    "a11y.theme": "Toggle theme",
+    "nav.all": "← All Games",
+    "nav.privacy": "Privacy Policy",
+    "hero.badge": "Coming soon to Google Play",
+    "hero.title": "<span class=\"grad-text\">Infinite</span><br />Cruiser",
+    "hero.lead": "An <b>idle spaceship game</b> about leaving Earth and never stopping. Shatter asteroids, research the constellations, and pass humanity's space exploration records one by one.",
+    "hero.dl": "🚀 Coming to Google Play",
+    "hero.more": "About the Game",
+    "hero.pills": "<span>Idle</span><span>Spaceship Growth</span><span>One-Handed</span><span>Global Ranking</span>",
+    "fc.a": "🪐 Passing Saturn!",
+    "fc.b": "☄️ Asteroid smashed",
+    "about.title": "What is Infinite Cruiser?",
+    "about.p1": "One small ship leaves Earth and keeps moving forward. Shatter the asteroids in your way to earn credits, then spend them <b>lighting up constellations</b> to grow your ship. You start by aiming with your thumb, but with enough research <b>your ship fights and flies on its own</b>.",
+    "about.p2": "The International Space Station, the Moon, Saturn, Voyager 1, and on beyond the galaxy. Keep saying “<b>just until the next record…</b>” and you'll find you have left the solar system behind.",
+    "why.title": "Why did I make this game?",
+    "why.p1": "There are plenty of space games, but I felt that few of them convey how vast and quiet space really is. Instead of a screen full of buttons and pop-ups, I wanted to capture a steady voyage through darkness and starlight.",
+    "why.quote": "“Let's make a game that feels like traveling through space just by leaving it on.”",
+    "why.p2": "That's how Infinite Cruiser was born.",
+    "why.principles": "<span>Quiet over flashy</span><span>Journey over numbers</span><span>Steady over rushed</span>",
+    "feat.title": "Features",
+    "feat.1.t": "From Manual Aim to Autopilot",
+    "feat.1.d": "Aim with one thumb, then unlock auto-fire through research.",
+    "feat.2.t": "The Voyage Never Stops",
+    "feat.2.d": "Your ship keeps flying for up to 12 hours while you're away.",
+    "feat.3.t": "Real Exploration Records",
+    "feat.3.d": "Travel past the distances of Apollo 11 and Voyager 1.",
+    "feat.4.t": "From Earth to the Edge",
+    "feat.4.d": "16 regions, from Earth's neighborhood to the observable universe.",
+    "feat.5.t": "Constellations & 20 Weapons",
+    "feat.5.d": "From lasers to a black hole cannon, build your own ship.",
+    "feat.6.t": "Animal Captains",
+    "feat.6.d": "Mio the cat and Bori the dog keep watch on the bridge.",
+    "rec.title": "Recommended for",
+    "rec.1": "Anyone who enjoys steady growth in short sessions",
+    "rec.2": "Fans of space, stars and space probes",
+    "rec.3": "Anyone looking for a calm, quiet game",
+    "rec.4": "Anyone who wants to support indie games",
+    "road.title": "Upcoming Updates",
+    "road.1.t": "Launch on Google Play",
+    "road.1.d": "The Android version is coming first.",
+    "road.2.t": "Content and balance improvements",
+    "road.2.d": "A longer journey with weightier impact.",
+    "road.note": "We see launch not as the end but as the beginning. We'll keep improving the game by actively listening to player feedback.",
+    "cta.title": "Departing soon",
+    "cta.p": "Infinite Cruiser is getting ready for launch.<br />If you have questions or wishes for the game, we'd love to hear from you by email.",
+    "cta.dl": "✉️ Send Feedback",
+    "cta.privacy": "🔒 Terms & Privacy Policy",
+    "foot.home": "Home",
+    "foot.top": "Back to top ↑",
+    "shot.alt": "Infinite Cruiser screenshot",
+    "shot.ph": "Placeholder screenshot"
+  },
+  ja: {
+    "meta.title": "インフィニット・クルーザー：放置型 宇宙船育成（Infinite Cruiser） | SentiLab",
+    "meta.desc": "インフィニット・クルーザー（Infinite Cruiser : Idle Space）は、地球を旅立ち果てしなく航海する放置型の宇宙船育成ゲームです。隕石を砕き、星座を研究して船を育て、人類の実際の宇宙探査記録を超えていきましょう。",
+    "a11y.theme": "テーマ切り替え",
+    "nav.all": "← ゲーム一覧",
+    "nav.privacy": "プライバシーポリシー",
+    "hero.badge": "Google Playで配信準備中",
+    "hero.title": "<span class=\"grad-text\">インフィニット</span><br />クルーザー",
+    "hero.lead": "地球を旅立ち、果てしなく進み続ける<b>放置型の宇宙船育成</b>ゲーム。隕石を砕き、星座を研究し、人類が残した宇宙探査の記録をひとつずつ超えていきましょう。",
+    "hero.dl": "🚀 Google Playで配信予定",
+    "hero.more": "ゲーム紹介を見る",
+    "hero.pills": "<span>放置型</span><span>宇宙船育成</span><span>片手操作</span><span>グローバルランキング</span>",
+    "fc.a": "🪐 土星を通過！",
+    "fc.b": "☄️ 隕石を破壊",
+    "about.title": "インフィニット・クルーザーってどんなゲーム？",
+    "about.p1": "小さな宇宙船が一隻、地球を離れて進んでいきます。迫りくる隕石を砕くとクレジットがたまり、そのクレジットで<b>星座をひとつずつ灯しながら</b>船を育てます。最初は親指で直接狙いますが、研究が進むと<b>船が自ら戦いながら航海</b>するようになります。",
+    "about.p2": "国際宇宙ステーション、月、土星、ボイジャー1号、そして銀河の向こうまで。「<b>次の記録まで、あと少しだけ…</b>」と続けるうちに、いつの間にか太陽系を飛び出しているはずです。",
+    "why.title": "なぜこのゲームを作ったのか？",
+    "why.p1": "宇宙を扱ったゲームはたくさんありますが、宇宙がどれほど広く静かなのかを感じさせてくれるゲームは少ないと思っていました。画面いっぱいのボタンやポップアップの代わりに、闇と星明かりの間を黙々と進む航海を描きたかったのです。",
+    "why.quote": "「つけておくだけで、宇宙を旅している気分になれるゲームを作ろう。」",
+    "why.p2": "インフィニット・クルーザーはこうして生まれました。",
+    "why.principles": "<span>派手さより静けさ</span><span>数字より旅路</span><span>焦りより積み重ね</span>",
+    "feat.title": "ゲームの特徴",
+    "feat.1.t": "手動照準から自動航海へ",
+    "feat.1.d": "親指ひとつで狙い、研究で自動射撃を解放しましょう。",
+    "feat.2.t": "アプリを閉じても続く航海",
+    "feat.2.d": "休んでいる間も最大12時間まで航海が続きます。",
+    "feat.3.t": "実際の宇宙探査記録",
+    "feat.3.d": "アポロ11号やボイジャー1号の距離を超えてみましょう。",
+    "feat.4.t": "地球から宇宙の果てまで",
+    "feat.4.d": "地球圏から観測可能な宇宙まで、16の領域。",
+    "feat.5.t": "星座研究と20種の武器",
+    "feat.5.d": "レーザーからブラックホール砲まで、自分だけの船に。",
+    "feat.6.t": "一緒に旅する動物船長",
+    "feat.6.d": "ネコのミオとイヌのボリがブリッジを守ります。",
+    "rec.title": "こんな方におすすめ",
+    "rec.1": "すきま時間にコツコツ育てるのが好きな方",
+    "rec.2": "宇宙や星、探査機の話が好きな方",
+    "rec.3": "静かで落ち着いた雰囲気のゲームを探している方",
+    "rec.4": "インディーゲームを応援したい方",
+    "road.title": "今後のアップデート",
+    "road.1.t": "Google Playで正式リリース",
+    "road.1.d": "まずはAndroid版をお届けする予定です。",
+    "road.2.t": "コンテンツとバランスの改善",
+    "road.2.d": "より長い旅路と、より重みのある手応えを準備します。",
+    "road.note": "リリースは終わりではなく始まりだと考えています。プレイヤーの皆さまのフィードバックを積極的に取り入れ、これからも成長させていきます。",
+    "cta.title": "まもなく出航します",
+    "cta.p": "インフィニット・クルーザーは現在リリース準備中です。<br />ご質問やご要望があれば、いつでもメールでお聞かせください。",
+    "cta.dl": "✉️ ご意見を送る",
+    "cta.privacy": "🔒 利用規約・プライバシーポリシー",
+    "foot.home": "ホーム",
+    "foot.top": "トップへ ↑",
+    "shot.alt": "インフィニット・クルーザー スクリーンショット",
+    "shot.ph": "仮スクリーンショット"
+  }
+};
+</script>
+<script src="./i18n.js"></script>
+<script>
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+
+/* 임시 스크린샷: 실제 이미지는 SCREENSHOTS 배열에 경로를 넣으면 교체됩니다 */
+const SCREENSHOTS = ["./infinite_cruiser_kr_0.webp", "./infinite_cruiser_kr_1.webp", "./infinite_cruiser_kr_2.webp"];
+const PH = [["#7c5cff", "#22d3ee", "🚀"], ["#ff6ec7", "#7c5cff", "🪐"], ["#22d3ee", "#10b981", "☄️"]];
+$$("[data-ph]").forEach(el => {
+  const i = +el.dataset.ph, src = SCREENSHOTS[i], [a, b, e] = PH[i];
+  el.innerHTML = src ? `<img src="${src}" alt="${i18n.t("shot.alt")} ${i + 1}" loading="lazy">` :
+    `<svg viewBox="0 0 225 470" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${i18n.t("shot.ph")} ${i + 1}">
+      <defs><linearGradient id="p${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs>
+      <rect width="225" height="470" fill="url(#p${i})"/>
+      <g fill="#fff" opacity=".13"><circle cx="190" cy="70" r="70"/><circle cx="30" cy="420" r="90"/><rect x="40" y="250" width="150" height="150" rx="30" transform="rotate(18 115 325)"/></g>
+      <text x="112" y="245" text-anchor="middle" font-size="64">${e}</text>
+      <text x="112" y="290" text-anchor="middle" font-size="13" font-family="sans-serif" font-weight="700" fill="#fff" opacity=".85">SCREENSHOT ${i + 1}</text>
+      <text x="112" y="310" text-anchor="middle" font-size="10" font-family="sans-serif" fill="#fff" opacity=".6">PLACEHOLDER</text></svg>`;
+});
+
+/* 헤더·진행바 */
+const header = $("#header"), progress = $("#progress");
+addEventListener("scroll", () => {
+  header.classList.toggle("scrolled", scrollY > 20);
+  const h = document.documentElement;
+  progress.style.width = (scrollY / (h.scrollHeight - h.clientHeight) * 100) + "%";
+}, { passive: true });
+
+/* 등장 애니메이션 */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .15 });
+$$(".reveal").forEach(el => io.observe(el));
+
+/* 호버 인터랙션 */
+if (matchMedia("(hover:hover)").matches) {
+  $$(".tile").forEach(t => t.addEventListener("pointermove", e => {
+    const r = t.getBoundingClientRect();
+    t.style.setProperty("--mx", (e.clientX - r.left) / r.width * 100 + "%");
+    t.style.setProperty("--my", (e.clientY - r.top) / r.height * 100 + "%");
+  }));
+  const v = $("#tilt");
+  v.addEventListener("pointermove", e => {
+    const r = v.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    v.style.transform = `perspective(900px) rotateY(${x * 12}deg) rotateX(${-y * 12}deg)`;
+  });
+  v.addEventListener("pointerleave", () => v.style.transform = "");
+}
+
+/* 테마 (메인 페이지와 설정 공유) */
+const root = document.documentElement, btn = $("#themeBtn");
+const saved = () => { try { return localStorage.getItem("theme"); } catch { return null; } };
+function setTheme(t) { root.dataset.theme = t; btn.textContent = t === "dark" ? "🌙" : "☀️"; try { localStorage.setItem("theme", t); } catch {} }
+setTheme(saved() || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"));
+btn.onclick = () => setTheme(root.dataset.theme === "dark" ? "light" : "dark");
+</script>
+</body>
+</html>
